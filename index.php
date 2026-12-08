@@ -195,91 +195,212 @@
         </div>
     </section>
 
-    <!-- 1. Curated Tour Packages Showcase -->
+    <!-- Why Choose Us Section (Heritage & Trust Block) -->
+    <section id="why-choose-us" class="bg-white py-20 border-b border-slate-100">
+        <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center max-w-2xl mx-auto mb-12 reveal-on-scroll opacity-0 translate-y-6 transition-all duration-700">
+                <p class="text-sm text-slate-600 mb-1">Founded in 2013</p>
+                <h2 class="font-serif text-4xl sm:text-5xl font-bold text-slate-900">Why Choose Us?</h2>
+            </div>
+
+            <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-7">
+                <div class="reveal-on-scroll opacity-0 translate-y-6 transition-all duration-700 bg-white p-8 rounded-2xl border border-slate-100 shadow-[0_4px_24px_rgba(0,0,0,0.04)] hover:shadow-[0_8px_30px_rgba(0,0,0,0.08)] hover:-translate-y-1 text-center">
+                    <div class="w-12 h-12 mx-auto mb-4 text-slate-900 flex items-center justify-center">
+                        <svg class="w-10 h-10" fill="none" stroke="currentColor" stroke-width="1.6" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M9 12l2 2 4-4m5.618-4.016A11.955 11.955 0 0112 2.944a11.955 11.955 0 01-8.618 3.04A12.02 12.02 0 003 9c0 5.591 3.824 10.29 9 11.622 5.176-1.332 9-6.03 9-11.622 0-1.042-.133-2.052-.382-3.016z"/></svg>
+                    </div>
+                    <h3 class="text-sm font-bold uppercase tracking-wider text-slate-900 mb-2">12+ Years of Experience</h3>
+                    <p class="text-xs sm:text-sm text-slate-600 leading-relaxed">Delivering memorable journeys with trusted expertise built over a decade in Sri Lankan tourism.</p>
+                </div>
+
+                <div class="reveal-on-scroll opacity-0 translate-y-6 transition-all duration-700 bg-white p-8 rounded-2xl border border-slate-100 shadow-[0_4px_24px_rgba(0,0,0,0.04)] hover:shadow-[0_8px_30px_rgba(0,0,0,0.08)] hover:-translate-y-1 text-center">
+                    <div class="w-12 h-12 mx-auto mb-4 text-slate-900 flex items-center justify-center">
+                        <svg class="w-10 h-10" fill="none" stroke="currentColor" stroke-width="1.6" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M9 12h6m-6 4h6m2 5H7a2 2 0 01-2-2V5a2 2 0 012-2h5.586a1 1 0 01.707.293l5.414 5.414a1 1 0 01.293.707V19a2 2 0 01-2 2z"/></svg>
+                    </div>
+                    <h3 class="text-sm font-bold uppercase tracking-wider text-slate-900 mb-2">Licensed &amp; Recognised</h3>
+                    <p class="text-xs sm:text-sm text-slate-600 leading-relaxed">Officially registered tourist vehicles and vetted chauffeurs for your complete peace of mind.</p>
+                </div>
+
+                <div class="reveal-on-scroll opacity-0 translate-y-6 transition-all duration-700 bg-white p-8 rounded-2xl border border-slate-100 shadow-[0_4px_24px_rgba(0,0,0,0.04)] hover:shadow-[0_8px_30px_rgba(0,0,0,0.08)] hover:-translate-y-1 text-center">
+                    <div class="w-12 h-12 mx-auto mb-4 text-slate-900 flex items-center justify-center">
+                        <svg class="w-10 h-10" fill="none" stroke="currentColor" stroke-width="1.6" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M12 6V4m0 2a2 2 0 100 4m0-4a2 2 0 110 4m-6 8a2 2 0 100-4m0 4a2 2 0 110-4m0 4v2m0-6V4m6 6v10m6-2a2 2 0 100-4m0 4a2 2 0 110-4m0 4v2m0-6V4"/></svg>
+                    </div>
+                    <h3 class="text-sm font-bold uppercase tracking-wider text-slate-900 mb-2">Customized Tours</h3>
+                    <p class="text-xs sm:text-sm text-slate-600 leading-relaxed">Tailor-made itineraries and point-to-point transfers like Tangalle to Galle crafted to your style.</p>
+                </div>
+
+                <div class="reveal-on-scroll opacity-0 translate-y-6 transition-all duration-700 bg-white p-8 rounded-2xl border border-slate-100 shadow-[0_4px_24px_rgba(0,0,0,0.04)] hover:shadow-[0_8px_30px_rgba(0,0,0,0.08)] hover:-translate-y-1 text-center">
+                    <div class="w-12 h-12 mx-auto mb-4 text-slate-900 flex items-center justify-center">
+                        <svg class="w-10 h-10" fill="none" stroke="currentColor" stroke-width="1.6" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M17 8h2a2 2 0 012 2v6a2 2 0 01-2 2h-2v4l-4-4H9a1.994 1.994 0 01-1.414-.586m0 0L11 14h4a2 2 0 002-2V6a2 2 0 00-2-2H5a2 2 0 00-2 2v6a2 2 0 002 2h2v4l.586-.586z"/></svg>
+                    </div>
+                    <h3 class="text-sm font-bold uppercase tracking-wider text-slate-900 mb-2">English-Speaking Guides</h3>
+                    <p class="text-xs sm:text-sm text-slate-600 leading-relaxed">Friendly chauffeurs who make your journey smooth, safe, and easy to follow.</p>
+                </div>
+
+                <div class="reveal-on-scroll opacity-0 translate-y-6 transition-all duration-700 bg-white p-8 rounded-2xl border border-slate-100 shadow-[0_4px_24px_rgba(0,0,0,0.04)] hover:shadow-[0_8px_30px_rgba(0,0,0,0.08)] hover:-translate-y-1 text-center">
+                    <div class="w-12 h-12 mx-auto mb-4 text-slate-900 flex items-center justify-center">
+                        <svg class="w-10 h-10" fill="none" stroke="currentColor" stroke-width="1.6" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M12 8v4l3 3m6-3a9 9 0 11-18 0 9 9 0 0118 0z"/></svg>
+                    </div>
+                    <h3 class="text-sm font-bold uppercase tracking-wider text-slate-900 mb-2">24/7 Assistance</h3>
+                    <p class="text-xs sm:text-sm text-slate-600 leading-relaxed">Round-the-clock WhatsApp &amp; email support to keep your trip worry-free, wherever you are.</p>
+                </div>
+
+                <div class="reveal-on-scroll opacity-0 translate-y-6 transition-all duration-700 bg-white p-8 rounded-2xl border border-slate-100 shadow-[0_4px_24px_rgba(0,0,0,0.04)] hover:shadow-[0_8px_30px_rgba(0,0,0,0.08)] hover:-translate-y-1 text-center">
+                    <div class="w-12 h-12 mx-auto mb-4 text-slate-900 flex items-center justify-center">
+                        <svg class="w-10 h-10" fill="none" stroke="currentColor" stroke-width="1.6" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M5 3v4M3 5h4M6 17v4m-2-2h4m5-16l2.286 6.857L21 12l-5.714 2.143L13 21l-2.286-6.857L5 12l5.714-2.143L13 3z"/></svg>
+                    </div>
+                    <h3 class="text-sm font-bold uppercase tracking-wider text-slate-900 mb-2">Professional Yet Personal</h3>
+                    <p class="text-xs sm:text-sm text-slate-600 leading-relaxed">A perfect blend of professionalism and personalized service to make you feel at home.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 2. Featured Tour Packages Showcase -->
     <section id="packages" class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-20">
-        <div class="flex flex-col md:flex-row md:items-end justify-between gap-4 mb-10">
+        <div class="flex flex-col md:flex-row md:items-end justify-between gap-4 mb-10 reveal-on-scroll opacity-0 translate-y-6 transition-all duration-700">
             <div>
                 <span class="text-xs font-bold uppercase tracking-widest text-ocean">Curated Experiences</span>
-                <h2 class="font-serif text-3xl sm:text-4xl font-bold text-slate-900 mt-1">Signature Island Packages</h2>
+                <h2 class="font-serif text-3xl sm:text-4xl font-bold text-slate-900 mt-1">Featured Tour Packages</h2>
             </div>
             <p class="text-sm text-slate-600 max-w-md">Handcrafted private itineraries with transparent flat rates, air-conditioned vehicles, and English-speaking local chauffeurs.</p>
         </div>
 
-        <div class="grid grid-cols-1 md:grid-cols-3 gap-7">
+        <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6">
             <!-- Package 1 -->
-            <article class="bg-white rounded-2xl border border-slate-200/80 overflow-hidden shadow-sm hover:shadow-xl transition group flex flex-col">
-                <div class="relative h-56 overflow-hidden">
-                    <img src="/uploads/wildlife-peacock.jpg" alt="Southern Coast & Wildlife Explorer" class="w-full h-full object-cover group-hover:scale-105 transition duration-500">
-                    <span class="absolute top-3 left-3 px-3 py-1 rounded-full bg-white/90 backdrop-blur text-xs font-bold text-slate-800">3 Days / 2 Nights</span>
+            <article class="pkg-card reveal-on-scroll opacity-0 translate-y-6 transition-all duration-500 bg-sky-50/70 rounded-2xl border border-slate-200/90 overflow-hidden shadow-sm hover:shadow-xl hover:border-ocean/50 flex flex-col group">
+                <div class="relative h-52 overflow-hidden">
+                    <img src="/uploads/kandy-temple.jpg" alt="Classic Mini Tour" class="w-full h-full object-cover group-hover:scale-105 transition duration-500">
+                    <span class="absolute top-3 left-3 px-2.5 py-1 rounded-md bg-white/90 backdrop-blur text-[11px] font-bold text-slate-800">3 Days • Culture</span>
                 </div>
-                <div class="p-6 flex-1 flex flex-col">
-                    <h3 class="font-bold text-xl text-slate-900 mb-2">Southern Coast: Tangalle to Galle</h3>
-                    <p class="text-sm text-slate-600 mb-4">Golden beaches, Mirissa whale watching, stilt fishermen, and a guided sunset walk inside Galle Dutch Fort.</p>
-                    <ul class="text-xs text-slate-500 space-y-1.5 mb-6">
-                        <li>✓ Private AC Sedan or Van + Fuel</li>
-                        <li>✓ Flexible beach &amp; café stops</li>
-                    </ul>
-                    <div class="mt-auto pt-4 border-t border-slate-100 flex items-center justify-between">
-                        <div>
-                            <span class="text-xs text-slate-400 block">Starting from</span>
-                            <span class="text-xl font-extrabold text-slate-900">$185</span>
-                        </div>
-                        <button onclick="selectPackage('Southern Coast: Tangalle to Galle ($185)')" class="px-4 py-2 rounded-xl bg-slate-900 hover:bg-ocean text-white text-xs font-semibold transition">
-                            Book Package
+                <div class="p-5 flex-1 flex flex-col text-center">
+                    <h3 class="font-bold text-lg text-slate-900 mb-2">Classic Mini Tour</h3>
+                    <p class="text-xs text-slate-600 leading-relaxed mb-4">Colombo, Kandy, Dambulla, Sigiriya &amp; Anuradhapura with private AC transport.</p>
+                    <div class="mt-auto pt-3">
+                        <button onclick="selectPackage('Classic Mini Tour ($185)')" class="px-6 py-2 rounded-full border border-slate-300 bg-white hover:bg-slate-900 hover:text-white hover:border-slate-900 text-slate-900 text-xs font-semibold transition">
+                            Book Now
                         </button>
                     </div>
                 </div>
             </article>
 
             <!-- Package 2 -->
-            <article class="bg-white rounded-2xl border border-slate-200/80 overflow-hidden shadow-sm hover:shadow-xl transition group flex flex-col">
-                <div class="relative h-56 overflow-hidden">
-                    <img src="/uploads/sigiriya-sunrise.jpg" alt="Cultural Triangle" class="w-full h-full object-cover group-hover:scale-105 transition duration-500">
-                    <span class="absolute top-3 left-3 px-3 py-1 rounded-full bg-white/90 backdrop-blur text-xs font-bold text-slate-800">Full Day Trip</span>
+            <article class="pkg-card reveal-on-scroll opacity-0 translate-y-6 transition-all duration-500 bg-sky-50/70 rounded-2xl border border-slate-200/90 overflow-hidden shadow-sm hover:shadow-xl hover:border-ocean/50 flex flex-col group">
+                <div class="relative h-52 overflow-hidden">
+                    <img src="/uploads/sigiriya-aerial.jpg" alt="Best of Sri Lanka" class="w-full h-full object-cover group-hover:scale-105 transition duration-500">
+                    <span class="absolute top-3 left-3 px-2.5 py-1 rounded-md bg-white/90 backdrop-blur text-[11px] font-bold text-slate-800">7 Days • Heritage</span>
                 </div>
-                <div class="p-6 flex-1 flex flex-col">
-                    <h3 class="font-bold text-xl text-slate-900 mb-2">Sigiriya &amp; Kandy Heritage</h3>
-                    <p class="text-sm text-slate-600 mb-4">Climb the iconic Lion Rock Fortress, visit Dambulla Cave Temple, and experience Kandy's Sacred Tooth Relic.</p>
-                    <ul class="text-xs text-slate-500 space-y-1.5 mb-6">
-                        <li>✓ Hotel pickup &amp; drop-off</li>
-                        <li>✓ Bottled water &amp; Wi-Fi onboard</li>
-                    </ul>
-                    <div class="mt-auto pt-4 border-t border-slate-100 flex items-center justify-between">
-                        <div>
-                            <span class="text-xs text-slate-400 block">Starting from</span>
-                            <span class="text-xl font-extrabold text-slate-900">$120</span>
-                        </div>
-                        <button onclick="selectPackage('Sigiriya & Kandy Heritage ($120)')" class="px-4 py-2 rounded-xl bg-slate-900 hover:bg-ocean text-white text-xs font-semibold transition">
-                            Book Package
+                <div class="p-5 flex-1 flex flex-col text-center">
+                    <h3 class="font-bold text-lg text-slate-900 mb-2">Best of Sri Lanka</h3>
+                    <p class="text-xs text-slate-600 leading-relaxed mb-4">A week of heritage, wildlife, tea country, and cultural highlights discovery journey.</p>
+                    <div class="mt-auto pt-3">
+                        <button onclick="selectPackage('Best of Sri Lanka ($490)')" class="px-6 py-2 rounded-full border border-slate-300 bg-white hover:bg-slate-900 hover:text-white hover:border-slate-900 text-slate-900 text-xs font-semibold transition">
+                            Book Now
                         </button>
                     </div>
                 </div>
             </article>
 
             <!-- Package 3 -->
-            <article class="bg-white rounded-2xl border border-slate-200/80 overflow-hidden shadow-sm hover:shadow-xl transition group flex flex-col">
-                <div class="relative h-56 overflow-hidden">
-                    <img src="/uploads/yala-leopard.jpg" alt="Yala Safari" class="w-full h-full object-cover group-hover:scale-105 transition duration-500">
-                    <span class="absolute top-3 left-3 px-3 py-1 rounded-full bg-amberwarm text-white text-xs font-bold">Most Popular</span>
+            <article class="pkg-card reveal-on-scroll opacity-0 translate-y-6 transition-all duration-500 bg-sky-50/70 rounded-2xl border border-slate-200/90 overflow-hidden shadow-sm hover:shadow-xl hover:border-ocean/50 flex flex-col group">
+                <div class="relative h-52 overflow-hidden">
+                    <img src="/uploads/yala-leopard.jpg" alt="Scenic Sri Lanka" class="w-full h-full object-cover group-hover:scale-105 transition duration-500">
+                    <span class="absolute top-3 left-3 px-2.5 py-1 rounded-md bg-amberwarm text-white text-[11px] font-bold">5 Days • Safari</span>
                 </div>
-                <div class="p-6 flex-1 flex flex-col">
-                    <h3 class="font-bold text-xl text-slate-900 mb-2">Yala National Park Leopard Safari</h3>
-                    <p class="text-sm text-slate-600 mb-4">Early morning 4x4 safari jeep excursion with an expert wildlife tracker from Tangalle, Ella, or Galle.</p>
-                    <ul class="text-xs text-slate-500 space-y-1.5 mb-6">
-                        <li>✓ Private 4x4 Safari Jeep</li>
-                        <li>✓ Chilled refreshments included</li>
-                    </ul>
-                    <div class="mt-auto pt-4 border-t border-slate-100 flex items-center justify-between">
-                        <div>
-                            <span class="text-xs text-slate-400 block">Starting from</span>
-                            <span class="text-xl font-extrabold text-slate-900">$110</span>
-                        </div>
-                        <button onclick="selectPackage('Yala National Park Leopard Safari ($110)')" class="px-4 py-2 rounded-xl bg-slate-900 hover:bg-ocean text-white text-xs font-semibold transition">
-                            Book Package
+                <div class="p-5 flex-1 flex flex-col text-center">
+                    <h3 class="font-bold text-lg text-slate-900 mb-2">Scenic Sri Lanka</h3>
+                    <p class="text-xs text-slate-600 leading-relaxed mb-4">From Sigiriya rock fortress to Yala National Park and breathtaking hill country.</p>
+                    <div class="mt-auto pt-3">
+                        <button onclick="selectPackage('Scenic Sri Lanka ($340)')" class="px-6 py-2 rounded-full border border-slate-300 bg-white hover:bg-slate-900 hover:text-white hover:border-slate-900 text-slate-900 text-xs font-semibold transition">
+                            Book Now
                         </button>
                     </div>
                 </div>
             </article>
+
+            <!-- Package 4 -->
+            <article class="pkg-card reveal-on-scroll opacity-0 translate-y-6 transition-all duration-500 bg-sky-50/70 rounded-2xl border border-slate-200/90 overflow-hidden shadow-sm hover:shadow-xl hover:border-ocean/50 flex flex-col group">
+                <div class="relative h-52 overflow-hidden">
+                    <img src="/uploads/wildlife-peacock.jpg" alt="Ultimate Sri Lanka" class="w-full h-full object-cover group-hover:scale-105 transition duration-500">
+                    <span class="absolute top-3 left-3 px-2.5 py-1 rounded-md bg-white/90 backdrop-blur text-[11px] font-bold text-slate-800">10 Days • Island</span>
+                </div>
+                <div class="p-5 flex-1 flex flex-col text-center">
+                    <h3 class="font-bold text-lg text-slate-900 mb-2">Ultimate Sri Lanka</h3>
+                    <p class="text-xs text-slate-600 leading-relaxed mb-4">The complete island adventure — temples, safaris, Tangalle &amp; Galle beaches, and more.</p>
+                    <div class="mt-auto pt-3">
+                        <button onclick="selectPackage('Ultimate Sri Lanka ($680)')" class="px-6 py-2 rounded-full border border-slate-300 bg-white hover:bg-slate-900 hover:text-white hover:border-slate-900 text-slate-900 text-xs font-semibold transition">
+                            Book Now
+                        </button>
+                    </div>
+                </div>
+            </article>
+        </div>
+    </section>
+
+    <!-- 3. Auto-Play Video Slider Section -->
+    <section id="videos" class="bg-slate-950 text-white py-20 overflow-hidden">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex flex-col sm:flex-row sm:items-end justify-between gap-4 mb-10">
+                <div>
+                    <span class="text-xs font-bold uppercase tracking-widest text-amber-400">Sri Lanka in Motion</span>
+                    <h2 class="font-serif text-3xl sm:text-4xl font-bold mt-1">Discover Our Destinations</h2>
+                </div>
+                <div class="flex items-center gap-2">
+                    <button id="vidPrev" aria-label="Previous videos" class="w-10 h-10 rounded-full border border-white/20 hover:bg-white/10 flex items-center justify-center transition">&larr;</button>
+                    <button id="vidNext" aria-label="Next videos" class="w-10 h-10 rounded-full border border-white/20 hover:bg-white/10 flex items-center justify-center transition">&rarr;</button>
+                </div>
+            </div>
+
+            <div class="relative overflow-hidden">
+                <div id="videoSliderTrack" class="flex gap-5 transition-transform duration-700 ease-out">
+                    <!-- Video 1 -->
+                    <div class="min-w-[85%] sm:min-w-[48%] lg:min-w-[32%] rounded-2xl overflow-hidden relative h-80 bg-slate-900 border border-white/10 group">
+                        <video autoplay muted loop playsinline class="w-full h-full object-cover group-hover:scale-105 transition duration-700">
+                            <source src="https://visitsrilankatours.com/wp-content/uploads/2025/10/Galle1.mp4" type="video/mp4">
+                        </video>
+                        <div class="absolute inset-0 bg-gradient-to-t from-slate-950/80 via-transparent to-transparent"></div>
+                        <div class="absolute bottom-4 left-4 right-4">
+                            <span class="text-[11px] font-bold uppercase tracking-wider text-amber-300">Southern Coast</span>
+                            <h3 class="font-bold text-lg">Galle Fort &amp; Beaches</h3>
+                        </div>
+                    </div>
+
+                    <!-- Video 2 -->
+                    <div class="min-w-[85%] sm:min-w-[48%] lg:min-w-[32%] rounded-2xl overflow-hidden relative h-80 bg-slate-900 border border-white/10 group">
+                        <video autoplay muted loop playsinline class="w-full h-full object-cover group-hover:scale-105 transition duration-700">
+                            <source src="https://visitsrilankatours.com/wp-content/uploads/2025/10/Sigiriya1.mp4" type="video/mp4">
+                        </video>
+                        <div class="absolute inset-0 bg-gradient-to-t from-slate-950/80 via-transparent to-transparent"></div>
+                        <div class="absolute bottom-4 left-4 right-4">
+                            <span class="text-[11px] font-bold uppercase tracking-wider text-amber-300">Cultural Triangle</span>
+                            <h3 class="font-bold text-lg">Sigiriya Lion Rock</h3>
+                        </div>
+                    </div>
+
+                    <!-- Video 3 -->
+                    <div class="min-w-[85%] sm:min-w-[48%] lg:min-w-[32%] rounded-2xl overflow-hidden relative h-80 bg-slate-900 border border-white/10 group">
+                        <video autoplay muted loop playsinline class="w-full h-full object-cover group-hover:scale-105 transition duration-700">
+                            <source src="https://visitsrilankatours.com/wp-content/uploads/2025/10/Pinnawala1.mp4" type="video/mp4">
+                        </video>
+                        <div class="absolute inset-0 bg-gradient-to-t from-slate-950/80 via-transparent to-transparent"></div>
+                        <div class="absolute bottom-4 left-4 right-4">
+                            <span class="text-[11px] font-bold uppercase tracking-wider text-amber-300">Wildlife</span>
+                            <h3 class="font-bold text-lg">Pinnawala &amp; Elephants</h3>
+                        </div>
+                    </div>
+
+                    <!-- Video 4 -->
+                    <div class="min-w-[85%] sm:min-w-[48%] lg:min-w-[32%] rounded-2xl overflow-hidden relative h-80 bg-slate-900 border border-white/10 group">
+                        <video autoplay muted loop playsinline class="w-full h-full object-cover group-hover:scale-105 transition duration-700">
+                            <source src="https://yellowgreen-penguin-138962.hostingersite.com/wp-content/uploads/2025/09/Kithulgala.mp4" type="video/mp4">
+                        </video>
+                        <div class="absolute inset-0 bg-gradient-to-t from-slate-950/80 via-transparent to-transparent"></div>
+                        <div class="absolute bottom-4 left-4 right-4">
+                            <span class="text-[11px] font-bold uppercase tracking-wider text-amber-300">Adventure</span>
+                            <h3 class="font-bold text-lg">Kithulgala Rainforest</h3>
+                        </div>
+                    </div>
+                </div>
+            </div>
         </div>
     </section>
 
@@ -292,36 +413,65 @@
                 <p class="text-sm text-slate-600">Every vehicle is air-conditioned, sanitized, and driven by a vetted, English-speaking chauffeur.</p>
             </div>
 
-            <div class="grid grid-cols-1 md:grid-cols-3 gap-6 mb-16">
-                <div class="p-6 rounded-2xl bg-ivory border border-slate-200 hover:border-ocean transition">
-                    <div class="text-3xl mb-3">🚗</div>
-                    <h3 class="font-bold text-lg text-slate-900">Comfort AC Sedan</h3>
-                    <p class="text-xs text-slate-500 mb-4">Toyota Prius / Axio or similar</p>
-                    <div class="flex gap-3 text-xs font-semibold text-slate-700 mb-4">
-                        <span class="px-2.5 py-1 bg-white rounded-lg border">👤 Up to 3</span>
-                        <span class="px-2.5 py-1 bg-white rounded-lg border">🧳 2 Large Bags</span>
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-7 mb-16">
+                <!-- Vehicle 1: Comfort AC Sedan -->
+                <div class="rounded-2xl bg-ivory border border-slate-200 overflow-hidden shadow-sm hover:shadow-lg hover:border-ocean/50 transition flex flex-col group">
+                    <div class="relative h-52 overflow-hidden bg-slate-200">
+                        <img src="https://images.unsplash.com/photo-1549317661-bd32c8ce0db2?auto=format&fit=crop&w=900&q=80" alt="Comfort AC Sedan" class="w-full h-full object-cover group-hover:scale-105 transition duration-500">
+                        <span class="absolute top-3 right-3 px-2.5 py-1 rounded-full bg-white/90 backdrop-blur text-[11px] font-bold text-slate-800">Most Economical</span>
                     </div>
-                    <p class="text-xs text-slate-600">Ideal for solo travelers &amp; couples on airport or coastal transfers.</p>
+                    <div class="p-6 flex-1 flex flex-col">
+                        <h3 class="font-bold text-xl text-slate-900">Comfort AC Sedan</h3>
+                        <p class="text-xs font-medium text-ocean mb-3">Toyota Prius / Axio Hybrid</p>
+                        <div class="flex flex-wrap gap-2 text-xs font-semibold text-slate-700 mb-4">
+                            <span class="px-2.5 py-1 bg-white rounded-lg border border-slate-200">👤 Up to 3 Guests</span>
+                            <span class="px-2.5 py-1 bg-white rounded-lg border border-slate-200">🧳 2 Large Bags</span>
+                        </div>
+                        <p class="text-xs text-slate-600 leading-relaxed mb-5">Smooth, fuel-efficient hybrid sedan with cool AC and USB charging — ideal for solo travelers or couples on CMB Airport and Tangalle-to-Galle transfers.</p>
+                        <button type="button" onclick="selectPackage('Comfort AC Sedan Transfer')" class="mt-auto w-full py-2.5 rounded-xl bg-white hover:bg-slate-900 hover:text-white border border-slate-300 text-slate-900 text-xs font-bold transition">
+                            Select Sedan
+                        </button>
+                    </div>
                 </div>
-                <div class="p-6 rounded-2xl bg-ivory border border-slate-200 hover:border-ocean transition">
-                    <div class="text-3xl mb-3">🚐</div>
-                    <h3 class="font-bold text-lg text-slate-900">Executive KDH Van</h3>
-                    <p class="text-xs text-slate-500 mb-4">Toyota HiAce High-Roof</p>
-                    <div class="flex gap-3 text-xs font-semibold text-slate-700 mb-4">
-                        <span class="px-2.5 py-1 bg-white rounded-lg border">👤 Up to 8</span>
-                        <span class="px-2.5 py-1 bg-white rounded-lg border">🧳 8 Large Bags</span>
+
+                <!-- Vehicle 2: Executive KDH Van -->
+                <div class="rounded-2xl bg-ivory border border-slate-200 overflow-hidden shadow-sm hover:shadow-lg hover:border-ocean/50 transition flex flex-col group">
+                    <div class="relative h-52 overflow-hidden bg-slate-200">
+                        <img src="https://images.unsplash.com/photo-1565043666747-69f6646db940?auto=format&fit=crop&w=900&q=80" alt="Executive KDH Van" class="w-full h-full object-cover group-hover:scale-105 transition duration-500">
+                        <span class="absolute top-3 right-3 px-2.5 py-1 rounded-full bg-amberwarm text-white text-[11px] font-bold">Family Favorite</span>
                     </div>
-                    <p class="text-xs text-slate-600">Spacious legroom, dual AC, and surfboard/stroller space for families.</p>
+                    <div class="p-6 flex-1 flex flex-col">
+                        <h3 class="font-bold text-xl text-slate-900">Executive KDH Van</h3>
+                        <p class="text-xs font-medium text-ocean mb-3">Toyota HiAce KDH High-Roof</p>
+                        <div class="flex flex-wrap gap-2 text-xs font-semibold text-slate-700 mb-4">
+                            <span class="px-2.5 py-1 bg-white rounded-lg border border-slate-200">👤 Up to 8 Guests</span>
+                            <span class="px-2.5 py-1 bg-white rounded-lg border border-slate-200">🧳 8 Large Bags</span>
+                        </div>
+                        <p class="text-xs text-slate-600 leading-relaxed mb-5">Sri Lanka's favorite touring van with high-roof headroom, reclining seats, dual-zone AC, and generous space for surfboards, strollers, and family luggage.</p>
+                        <button type="button" onclick="selectPackage('Executive KDH Van Transfer')" class="mt-auto w-full py-2.5 rounded-xl bg-white hover:bg-slate-900 hover:text-white border border-slate-300 text-slate-900 text-xs font-bold transition">
+                            Select Van
+                        </button>
+                    </div>
                 </div>
-                <div class="p-6 rounded-2xl bg-ivory border border-slate-200 hover:border-ocean transition">
-                    <div class="text-3xl mb-3">🚙</div>
-                    <h3 class="font-bold text-lg text-slate-900">Premium 4x4 SUV</h3>
-                    <p class="text-xs text-slate-500 mb-4">Mitsubishi Montero / Prado</p>
-                    <div class="flex gap-3 text-xs font-semibold text-slate-700 mb-4">
-                        <span class="px-2.5 py-1 bg-white rounded-lg border">👤 Up to 4</span>
-                        <span class="px-2.5 py-1 bg-white rounded-lg border">🧳 4 Large Bags</span>
+
+                <!-- Vehicle 3: Premium 4x4 SUV -->
+                <div class="rounded-2xl bg-ivory border border-slate-200 overflow-hidden shadow-sm hover:shadow-lg hover:border-ocean/50 transition flex flex-col group">
+                    <div class="relative h-52 overflow-hidden bg-slate-200">
+                        <img src="https://images.unsplash.com/photo-1519641471654-76ce0107ad1b?auto=format&fit=crop&w=900&q=80" alt="Premium 4x4 SUV" class="w-full h-full object-cover group-hover:scale-105 transition duration-500">
+                        <span class="absolute top-3 right-3 px-2.5 py-1 rounded-full bg-white/90 backdrop-blur text-[11px] font-bold text-slate-800">Hill Country Ready</span>
                     </div>
-                    <p class="text-xs text-slate-600">Built for hill-country tea estates, Ella, and scenic highland roads.</p>
+                    <div class="p-6 flex-1 flex flex-col">
+                        <h3 class="font-bold text-xl text-slate-900">Premium 4x4 SUV</h3>
+                        <p class="text-xs font-medium text-ocean mb-3">Toyota Land Cruiser Prado / Montero</p>
+                        <div class="flex flex-wrap gap-2 text-xs font-semibold text-slate-700 mb-4">
+                            <span class="px-2.5 py-1 bg-white rounded-lg border border-slate-200">👤 Up to 4 Guests</span>
+                            <span class="px-2.5 py-1 bg-white rounded-lg border border-slate-200">🧳 4 Large Bags</span>
+                        </div>
+                        <p class="text-xs text-slate-600 leading-relaxed mb-5">Luxury 4x4 comfort engineered for winding hill-country roads in Ella, Nuwara Eliya tea estates, and scenic island-wide private tours.</p>
+                        <button type="button" onclick="selectPackage('Premium 4x4 SUV Transfer')" class="mt-auto w-full py-2.5 rounded-xl bg-white hover:bg-slate-900 hover:text-white border border-slate-300 text-slate-900 text-xs font-bold transition">
+                            Select SUV
+                        </button>
+                    </div>
                 </div>
             </div>
 
@@ -454,30 +604,55 @@
         </div>
     </section>
 
-    <!-- 5. Traveler Reviews & Trust Section -->
-    <section class="bg-slate-900 text-white py-20">
-        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-            <div class="text-center max-w-xl mx-auto mb-12">
-                <span class="text-xs font-bold uppercase tracking-widest text-amber-400">Verified Travelers</span>
-                <h2 class="font-serif text-3xl sm:text-4xl font-bold mt-1">Loved by International Guests</h2>
+    <!-- 5. Traveler Feedback ("Wish You Were Here" Postcard Slider) -->
+    <section class="relative py-24 overflow-hidden text-white">
+        <div class="absolute inset-0 z-0">
+            <img src="/uploads/sigiriya-sunrise.jpg" alt="Sri Lanka Coastline" class="w-full h-full object-cover blur-[2px] scale-105">
+            <div class="absolute inset-0 bg-slate-950/65"></div>
+        </div>
+
+        <div class="relative z-10 max-w-5xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
+            <span class="text-[11px] font-bold uppercase tracking-[0.2em] text-amber-300">✈ Traveler Postcards</span>
+            <h2 class="font-serif text-3xl sm:text-5xl font-bold mt-2 mb-2">Wish You Were Here</h2>
+            <p class="text-sm text-slate-200 mb-10">Unedited notes from the road — straight from our international travelers.</p>
+
+            <div class="relative flex items-center justify-center gap-4">
+                <button id="pcPrev" aria-label="Previous postcard" class="w-10 h-10 rounded-full border border-white/30 bg-white/10 hover:bg-white/25 backdrop-blur flex items-center justify-center transition shrink-0">&larr;</button>
+
+                <!-- Postcard Frame -->
+                <div class="w-full max-w-xl p-2 rounded-xl shadow-2xl" style="background: repeating-linear-gradient(135deg, #dc2626 0 10px, #ffffff 10px 20px, #2563eb 20px 30px, #ffffff 30px 40px);">
+                    <div class="bg-[#FCFBF7] text-slate-800 rounded-lg p-6 sm:p-8 grid grid-cols-1 sm:grid-cols-12 gap-6 text-left min-h-[250px] items-center">
+                        <div class="sm:col-span-7 sm:border-r border-slate-200 sm:pr-6">
+                            <span class="text-[10px] font-bold uppercase tracking-widest text-slate-400">Post Card • Sri Lanka</span>
+                            <h3 id="pcTitle" class="font-serif text-xl font-bold text-slate-900 mt-1 mb-2">Had a Great Holiday!</h3>
+                            <p id="pcBody" class="text-xs sm:text-sm text-slate-600 leading-relaxed mb-4">
+                                "Booked a private van from Tangalle to Galle. Our driver arrived 15 minutes early, the AC was ice-cold, and we received WhatsApp confirmation immediately."
+                            </p>
+                            <div id="pcAuthor" class="font-serif italic text-base font-semibold text-rose-600">Liam &amp; Chloe — UK</div>
+                        </div>
+                        <div class="sm:col-span-5 flex flex-col items-end justify-between h-full">
+                            <div class="flex items-center gap-2">
+                                <div class="w-12 h-12 rounded-full border-2 border-dashed border-rose-400/70 flex items-center justify-center text-[9px] font-bold uppercase text-rose-500 rotate-[-12deg]">
+                                    Tango<br>Verified
+                                </div>
+                                <div class="w-14 h-16 rounded border-2 border-emerald-600/40 bg-emerald-50 flex flex-col items-center justify-center text-emerald-700 text-[10px] font-bold">
+                                    <span class="text-lg">🌴</span>
+                                    <span>SL</span>
+                                </div>
+                            </div>
+                            <div class="w-full space-y-2.5 mt-6">
+                                <div class="border-b border-slate-300/80 pb-1 text-[11px] text-slate-400">To: Future Travelers</div>
+                                <div id="pcRoute" class="border-b border-slate-300/80 pb-1 text-xs font-medium text-slate-600">Route: Tangalle → Galle</div>
+                                <div class="text-amber-500 text-xs">★★★★★ 5.0 / 5.0</div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <button id="pcNext" aria-label="Next postcard" class="w-10 h-10 rounded-full border border-white/30 bg-white/10 hover:bg-white/25 backdrop-blur flex items-center justify-center transition shrink-0">&rarr;</button>
             </div>
-            <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
-                <div class="p-6 rounded-2xl bg-white/5 border border-white/10">
-                    <div class="text-amber-400 text-sm mb-3">★★★★★</div>
-                    <p class="text-sm text-slate-300 leading-relaxed mb-4">"Booked a private van from Tangalle to Galle. Our driver arrived 15 minutes early, the AC was ice-cold, and we received WhatsApp confirmation immediately."</p>
-                    <div class="text-xs font-bold text-white">Liam &amp; Chloe — United Kingdom</div>
-                </div>
-                <div class="p-6 rounded-2xl bg-white/5 border border-white/10">
-                    <div class="text-amber-400 text-sm mb-3">★★★★★</div>
-                    <p class="text-sm text-slate-300 leading-relaxed mb-4">"Super smooth airport pickup at CMB after a long flight. Transparent pricing with zero hidden fees. Easily the best way to travel Sri Lanka."</p>
-                    <div class="text-xs font-bold text-white">Marco Rossi — Italy</div>
-                </div>
-                <div class="p-6 rounded-2xl bg-white/5 border border-white/10">
-                    <div class="text-amber-400 text-sm mb-3">★★★★★</div>
-                    <p class="text-sm text-slate-300 leading-relaxed mb-4">"We did the 3-day Southern Coast package. Our chauffeur knew the best quiet beaches and local lunch spots away from the crowds."</p>
-                    <div class="text-xs font-bold text-white">Hannah &amp; Ben — Australia</div>
-                </div>
-            </div>
+
+            <div id="pcDots" class="flex justify-center gap-2 mt-6"></div>
         </div>
     </section>
 
@@ -569,6 +744,88 @@
             document.getElementById('bookingForm').classList.remove('hidden');
             document.getElementById('confirmationState').classList.add('hidden');
         }
+
+        // Smooth Scroll Reveal
+        const revealObserver = new IntersectionObserver((entries) => {
+            entries.forEach((entry) => {
+                if (entry.isIntersecting) {
+                    entry.target.classList.remove('opacity-0', 'translate-y-6');
+                    entry.target.classList.add('opacity-100', 'translate-y-0');
+                    revealObserver.unobserve(entry.target);
+                }
+            });
+        }, { threshold: 0.12 });
+        document.querySelectorAll('.reveal-on-scroll').forEach((el) => revealObserver.observe(el));
+
+        // Subtle 3D Tilt Micro-interaction on Package Cards
+        document.querySelectorAll('.pkg-card').forEach((card) => {
+            card.addEventListener('mousemove', (e) => {
+                const rect = card.getBoundingClientRect();
+                const x = (e.clientX - rect.left) / rect.width - 0.5;
+                const y = (e.clientY - rect.top) / rect.height - 0.5;
+                card.style.transform = `perspective(900px) rotateX(${(-y * 4).toFixed(2)}deg) rotateY(${(x * 4).toFixed(2)}deg) translateY(-4px)`;
+            });
+            card.addEventListener('mouseleave', () => {
+                card.style.transform = '';
+            });
+        });
+
+        // Auto-Play Video Slider
+        const vidTrack = document.getElementById('videoSliderTrack');
+        const vidNext = document.getElementById('vidNext');
+        const vidPrev = document.getElementById('vidPrev');
+        let vidIndex = 0;
+
+        function slideVideos(dir) {
+            const cards = vidTrack.children.length;
+            const visible = window.innerWidth >= 1024 ? 3 : (window.innerWidth >= 640 ? 2 : 1);
+            const maxIndex = Math.max(0, cards - visible);
+            vidIndex = (vidIndex + dir + (maxIndex + 1)) % (maxIndex + 1);
+            const cardWidth = vidTrack.children[0].offsetWidth + 20;
+            vidTrack.style.transform = `translateX(-${vidIndex * cardWidth}px)`;
+        }
+        vidNext.addEventListener('click', () => slideVideos(1));
+        vidPrev.addEventListener('click', () => slideVideos(-1));
+        setInterval(() => slideVideos(1), 5000);
+
+        // Postcard Feedback Slider
+        const postcards = [
+            {
+                title: 'Had a Great Holiday!',
+                body: '"Booked a private van from Tangalle to Galle. Our driver arrived 15 minutes early, the AC was ice-cold, and we received WhatsApp confirmation immediately."',
+                author: 'Liam & Chloe — UK',
+                route: 'Route: Tangalle → Galle'
+            },
+            {
+                title: 'Seamless Airport Pickup',
+                body: '"Super smooth pickup at CMB after a long flight. Transparent flat pricing with zero hidden highway fees. Easily the best way to travel Sri Lanka."',
+                author: 'Marco Rossi — Italy',
+                route: 'Route: CMB Airport → Tangalle'
+            },
+            {
+                title: 'Unforgettable Safari & Coast',
+                body: '"We did the 5-day Scenic Sri Lanka tour. Our chauffeur knew the best quiet beaches, tea viewpoints, and local lunch spots away from the crowds."',
+                author: 'Hannah & Ben — Australia',
+                route: 'Route: Sigiriya → Yala → Galle'
+            }
+        ];
+        let pcIdx = 0;
+        const pcDots = document.getElementById('pcDots');
+        function renderPostcard(idx) {
+            pcIdx = (idx + postcards.length) % postcards.length;
+            const p = postcards[pcIdx];
+            document.getElementById('pcTitle').textContent = p.title;
+            document.getElementById('pcBody').textContent = p.body;
+            document.getElementById('pcAuthor').textContent = p.author;
+            document.getElementById('pcRoute').textContent = p.route;
+            pcDots.innerHTML = postcards.map((_, i) =>
+                `<button onclick="renderPostcard(${i})" class="h-1.5 rounded-full transition-all ${i === pcIdx ? 'w-6 bg-white' : 'w-2 bg-white/40'}"></button>`
+            ).join('');
+        }
+        document.getElementById('pcNext').addEventListener('click', () => renderPostcard(pcIdx + 1));
+        document.getElementById('pcPrev').addEventListener('click', () => renderPostcard(pcIdx - 1));
+        renderPostcard(0);
+        setInterval(() => renderPostcard(pcIdx + 1), 6500);
     </script>
 </body>
 </html>
