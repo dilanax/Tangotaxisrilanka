@@ -336,71 +336,36 @@
         </div>
     </section>
 
-    <!-- 3. Auto-Play Video Slider Section -->
-    <section id="videos" class="bg-slate-950 text-white py-20 overflow-hidden">
-        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-            <div class="flex flex-col sm:flex-row sm:items-end justify-between gap-4 mb-10">
-                <div>
-                    <span class="text-xs font-bold uppercase tracking-widest text-amber-400">Sri Lanka in Motion</span>
-                    <h2 class="font-serif text-3xl sm:text-4xl font-bold mt-1">Discover Our Destinations</h2>
-                </div>
-                <div class="flex items-center gap-2">
-                    <button id="vidPrev" aria-label="Previous videos" class="w-10 h-10 rounded-full border border-white/20 hover:bg-white/10 flex items-center justify-center transition">&larr;</button>
-                    <button id="vidNext" aria-label="Next videos" class="w-10 h-10 rounded-full border border-white/20 hover:bg-white/10 flex items-center justify-center transition">&rarr;</button>
-                </div>
-            </div>
+    <!-- 3. Full-Width Destination Video Showcase -->
+    <section id="videos" class="relative w-full min-h-screen flex flex-col justify-between overflow-hidden">
+        <!-- Preloaded Seamless Crossfade Videos -->
+        <div class="absolute inset-0 z-0">
+            <video autoplay muted loop playsinline preload="auto" class="dest-video absolute inset-0 w-full h-full object-cover transition-opacity duration-700 opacity-100" data-idx="0">
+                <source src="https://visitsrilankatours.com/wp-content/uploads/2025/10/Pinnawala1.mp4" type="video/mp4">
+            </video>
+            <video autoplay muted loop playsinline preload="auto" class="dest-video absolute inset-0 w-full h-full object-cover transition-opacity duration-700 opacity-0 pointer-events-none" data-idx="1">
+                <source src="https://visitsrilankatours.com/wp-content/uploads/2025/10/Galle1.mp4" type="video/mp4">
+            </video>
+            <video autoplay muted loop playsinline preload="auto" class="dest-video absolute inset-0 w-full h-full object-cover transition-opacity duration-700 opacity-0 pointer-events-none" data-idx="2">
+                <source src="https://visitsrilankatours.com/wp-content/uploads/2025/10/Sigiriya1.mp4" type="video/mp4">
+            </video>
+            <video autoplay muted loop playsinline preload="auto" class="dest-video absolute inset-0 w-full h-full object-cover transition-opacity duration-700 opacity-0 pointer-events-none" data-idx="3">
+                <source src="https://visitsrilankatours.com/wp-content/uploads/2025/10/Home-Banner.webm" type="video/webm">
+            </video>
+        </div>
 
-            <div class="relative overflow-hidden">
-                <div id="videoSliderTrack" class="flex gap-5 transition-transform duration-700 ease-out">
-                    <!-- Video 1 -->
-                    <div class="min-w-[85%] sm:min-w-[48%] lg:min-w-[32%] rounded-2xl overflow-hidden relative h-80 bg-slate-900 border border-white/10 group">
-                        <video autoplay muted loop playsinline class="w-full h-full object-cover group-hover:scale-105 transition duration-700">
-                            <source src="https://visitsrilankatours.com/wp-content/uploads/2025/10/Galle1.mp4" type="video/mp4">
-                        </video>
-                        <div class="absolute inset-0 bg-gradient-to-t from-slate-950/80 via-transparent to-transparent"></div>
-                        <div class="absolute bottom-4 left-4 right-4">
-                            <span class="text-[11px] font-bold uppercase tracking-wider text-amber-300">Southern Coast</span>
-                            <h3 class="font-bold text-lg">Galle Fort &amp; Beaches</h3>
-                        </div>
-                    </div>
+        <!-- Clean Top Title -->
+        <div class="relative z-10 max-w-[1440px] w-full mx-auto px-4 sm:px-6 lg:px-8 pt-12 text-white">
+            <span class="text-xs font-bold uppercase tracking-widest text-yellow-300 drop-shadow-[0_2px_6px_rgba(0,0,0,0.6)]">Sri Lanka in Motion</span>
+            <h2 class="font-serif text-3xl sm:text-5xl font-semibold mt-1 drop-shadow-[0_3px_10px_rgba(0,0,0,0.6)]">Discover Our Destinations</h2>
+        </div>
 
-                    <!-- Video 2 -->
-                    <div class="min-w-[85%] sm:min-w-[48%] lg:min-w-[32%] rounded-2xl overflow-hidden relative h-80 bg-slate-900 border border-white/10 group">
-                        <video autoplay muted loop playsinline class="w-full h-full object-cover group-hover:scale-105 transition duration-700">
-                            <source src="https://visitsrilankatours.com/wp-content/uploads/2025/10/Sigiriya1.mp4" type="video/mp4">
-                        </video>
-                        <div class="absolute inset-0 bg-gradient-to-t from-slate-950/80 via-transparent to-transparent"></div>
-                        <div class="absolute bottom-4 left-4 right-4">
-                            <span class="text-[11px] font-bold uppercase tracking-wider text-amber-300">Cultural Triangle</span>
-                            <h3 class="font-bold text-lg">Sigiriya Lion Rock</h3>
-                        </div>
-                    </div>
-
-                    <!-- Video 3 -->
-                    <div class="min-w-[85%] sm:min-w-[48%] lg:min-w-[32%] rounded-2xl overflow-hidden relative h-80 bg-slate-900 border border-white/10 group">
-                        <video autoplay muted loop playsinline class="w-full h-full object-cover group-hover:scale-105 transition duration-700">
-                            <source src="https://visitsrilankatours.com/wp-content/uploads/2025/10/Pinnawala1.mp4" type="video/mp4">
-                        </video>
-                        <div class="absolute inset-0 bg-gradient-to-t from-slate-950/80 via-transparent to-transparent"></div>
-                        <div class="absolute bottom-4 left-4 right-4">
-                            <span class="text-[11px] font-bold uppercase tracking-wider text-amber-300">Wildlife</span>
-                            <h3 class="font-bold text-lg">Pinnawala &amp; Elephants</h3>
-                        </div>
-                    </div>
-
-                    <!-- Video 4 -->
-                    <div class="min-w-[85%] sm:min-w-[48%] lg:min-w-[32%] rounded-2xl overflow-hidden relative h-80 bg-slate-900 border border-white/10 group">
-                        <video autoplay muted loop playsinline class="w-full h-full object-cover group-hover:scale-105 transition duration-700">
-                            <source src="https://yellowgreen-penguin-138962.hostingersite.com/wp-content/uploads/2025/09/Kithulgala.mp4" type="video/mp4">
-                        </video>
-                        <div class="absolute inset-0 bg-gradient-to-t from-slate-950/80 via-transparent to-transparent"></div>
-                        <div class="absolute bottom-4 left-4 right-4">
-                            <span class="text-[11px] font-bold uppercase tracking-wider text-amber-300">Adventure</span>
-                            <h3 class="font-bold text-lg">Kithulgala Rainforest</h3>
-                        </div>
-                    </div>
-                </div>
-            </div>
+        <!-- Clean Bottom Destination Switcher -->
+        <div class="relative z-10 max-w-[1440px] w-full mx-auto px-4 sm:px-6 lg:px-8 pb-10 flex flex-wrap items-center gap-2.5">
+            <button type="button" onclick="setDestVideo(0)" class="dest-pill px-4 py-2 rounded-full bg-white text-slate-900 text-xs font-bold shadow-md transition">Pinnawala Elephants</button>
+            <button type="button" onclick="setDestVideo(1)" class="dest-pill px-4 py-2 rounded-full bg-white/25 hover:bg-white/40 backdrop-blur-md text-white text-xs font-semibold border border-white/40 transition">Galle Fort &amp; Coast</button>
+            <button type="button" onclick="setDestVideo(2)" class="dest-pill px-4 py-2 rounded-full bg-white/25 hover:bg-white/40 backdrop-blur-md text-white text-xs font-semibold border border-white/40 transition">Sigiriya Lion Rock</button>
+            <button type="button" onclick="setDestVideo(3)" class="dest-pill px-4 py-2 rounded-full bg-white/25 hover:bg-white/40 backdrop-blur-md text-white text-xs font-semibold border border-white/40 transition">Ella &amp; Tea Country</button>
         </div>
     </section>
 
@@ -413,63 +378,87 @@
                 <p class="text-sm text-slate-600">Every vehicle is air-conditioned, sanitized, and driven by a vetted, English-speaking chauffeur.</p>
             </div>
 
-            <div class="grid grid-cols-1 md:grid-cols-3 gap-7 mb-16">
-                <!-- Vehicle 1: Comfort AC Sedan -->
+            <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6 mb-16">
+                <!-- Vehicle 1: Toyota Premio -->
                 <div class="rounded-2xl bg-ivory border border-slate-200 overflow-hidden shadow-sm hover:shadow-lg hover:border-ocean/50 transition flex flex-col group">
-                    <div class="relative h-52 overflow-hidden bg-slate-200">
-                        <img src="https://images.unsplash.com/photo-1549317661-bd32c8ce0db2?auto=format&fit=crop&w=900&q=80" alt="Comfort AC Sedan" class="w-full h-full object-cover group-hover:scale-105 transition duration-500">
-                        <span class="absolute top-3 right-3 px-2.5 py-1 rounded-full bg-white/90 backdrop-blur text-[11px] font-bold text-slate-800">Most Economical</span>
+                    <div class="relative h-48 bg-white overflow-hidden flex items-center justify-center p-3 border-b border-slate-100">
+                        <img src="/uploads/fleet-premio.png" alt="Toyota Premio" class="w-full h-full object-contain group-hover:scale-105 transition duration-500">
+                        <span class="absolute top-3 right-3 px-2.5 py-1 rounded-full bg-slate-100 text-[10px] font-bold text-slate-700">1–3 Guests</span>
                     </div>
-                    <div class="p-6 flex-1 flex flex-col">
-                        <h3 class="font-bold text-xl text-slate-900">Comfort AC Sedan</h3>
-                        <p class="text-xs font-medium text-ocean mb-3">Toyota Prius / Axio Hybrid</p>
-                        <div class="flex flex-wrap gap-2 text-xs font-semibold text-slate-700 mb-4">
-                            <span class="px-2.5 py-1 bg-white rounded-lg border border-slate-200">👤 Up to 3 Guests</span>
-                            <span class="px-2.5 py-1 bg-white rounded-lg border border-slate-200">🧳 2 Large Bags</span>
+                    <div class="p-5 flex-1 flex flex-col">
+                        <h3 class="font-bold text-lg text-slate-900">Toyota Premio</h3>
+                        <p class="text-xs font-medium text-ocean mb-2">Executive Comfort Sedan</p>
+                        <p class="text-xs text-slate-600 leading-relaxed mb-4">Smooth, quiet ride ideal for couples and solo travelers on airport pickups and coastal transfers.</p>
+                        <div class="flex flex-wrap gap-1.5 text-[11px] font-medium text-slate-700 mb-5">
+                            <span class="px-2 py-0.5 bg-white rounded-md border border-slate-200">❄️ Dual AC</span>
+                            <span class="px-2 py-0.5 bg-white rounded-md border border-slate-200">📶 Wi-Fi</span>
+                            <span class="px-2 py-0.5 bg-white rounded-md border border-slate-200">🧳 2 Bags</span>
                         </div>
-                        <p class="text-xs text-slate-600 leading-relaxed mb-5">Smooth, fuel-efficient hybrid sedan with cool AC and USB charging — ideal for solo travelers or couples on CMB Airport and Tangalle-to-Galle transfers.</p>
-                        <button type="button" onclick="selectPackage('Comfort AC Sedan Transfer')" class="mt-auto w-full py-2.5 rounded-xl bg-white hover:bg-slate-900 hover:text-white border border-slate-300 text-slate-900 text-xs font-bold transition">
-                            Select Sedan
+                        <button type="button" onclick="selectPackage('Toyota Premio Sedan Transfer')" class="mt-auto w-full py-2.5 rounded-xl bg-white hover:bg-slate-900 hover:text-white border border-slate-300 text-slate-900 text-xs font-bold transition">
+                            Select Premio
                         </button>
                     </div>
                 </div>
 
-                <!-- Vehicle 2: Executive KDH Van -->
+                <!-- Vehicle 2: Toyota Noah -->
                 <div class="rounded-2xl bg-ivory border border-slate-200 overflow-hidden shadow-sm hover:shadow-lg hover:border-ocean/50 transition flex flex-col group">
-                    <div class="relative h-52 overflow-hidden bg-slate-200">
-                        <img src="https://images.unsplash.com/photo-1565043666747-69f6646db940?auto=format&fit=crop&w=900&q=80" alt="Executive KDH Van" class="w-full h-full object-cover group-hover:scale-105 transition duration-500">
-                        <span class="absolute top-3 right-3 px-2.5 py-1 rounded-full bg-amberwarm text-white text-[11px] font-bold">Family Favorite</span>
+                    <div class="relative h-48 bg-white overflow-hidden flex items-center justify-center p-3 border-b border-slate-100">
+                        <img src="/uploads/fleet-noah.png" alt="Toyota Noah" class="w-full h-full object-contain group-hover:scale-105 transition duration-500">
+                        <span class="absolute top-3 right-3 px-2.5 py-1 rounded-full bg-ocean/10 text-[10px] font-bold text-ocean-dark">4–6 Guests</span>
                     </div>
-                    <div class="p-6 flex-1 flex flex-col">
-                        <h3 class="font-bold text-xl text-slate-900">Executive KDH Van</h3>
-                        <p class="text-xs font-medium text-ocean mb-3">Toyota HiAce KDH High-Roof</p>
-                        <div class="flex flex-wrap gap-2 text-xs font-semibold text-slate-700 mb-4">
-                            <span class="px-2.5 py-1 bg-white rounded-lg border border-slate-200">👤 Up to 8 Guests</span>
-                            <span class="px-2.5 py-1 bg-white rounded-lg border border-slate-200">🧳 8 Large Bags</span>
+                    <div class="p-5 flex-1 flex flex-col">
+                        <h3 class="font-bold text-lg text-slate-900">Toyota Noah</h3>
+                        <p class="text-xs font-medium text-ocean mb-2">Luxury Family MPV</p>
+                        <p class="text-xs text-slate-600 leading-relaxed mb-4">Modern sliding-door MPV with plush captain seats, ideal for families exploring the island.</p>
+                        <div class="flex flex-wrap gap-1.5 text-[11px] font-medium text-slate-700 mb-5">
+                            <span class="px-2 py-0.5 bg-white rounded-md border border-slate-200">❄️ Climate AC</span>
+                            <span class="px-2 py-0.5 bg-white rounded-md border border-slate-200">🔌 USB Ports</span>
+                            <span class="px-2 py-0.5 bg-white rounded-md border border-slate-200">🧳 5 Bags</span>
                         </div>
-                        <p class="text-xs text-slate-600 leading-relaxed mb-5">Sri Lanka's favorite touring van with high-roof headroom, reclining seats, dual-zone AC, and generous space for surfboards, strollers, and family luggage.</p>
-                        <button type="button" onclick="selectPackage('Executive KDH Van Transfer')" class="mt-auto w-full py-2.5 rounded-xl bg-white hover:bg-slate-900 hover:text-white border border-slate-300 text-slate-900 text-xs font-bold transition">
-                            Select Van
+                        <button type="button" onclick="selectPackage('Toyota Noah MPV Transfer')" class="mt-auto w-full py-2.5 rounded-xl bg-white hover:bg-slate-900 hover:text-white border border-slate-300 text-slate-900 text-xs font-bold transition">
+                            Select Noah
                         </button>
                     </div>
                 </div>
 
-                <!-- Vehicle 3: Premium 4x4 SUV -->
+                <!-- Vehicle 3: Toyota HiAce KDH -->
                 <div class="rounded-2xl bg-ivory border border-slate-200 overflow-hidden shadow-sm hover:shadow-lg hover:border-ocean/50 transition flex flex-col group">
-                    <div class="relative h-52 overflow-hidden bg-slate-200">
-                        <img src="https://images.unsplash.com/photo-1519641471654-76ce0107ad1b?auto=format&fit=crop&w=900&q=80" alt="Premium 4x4 SUV" class="w-full h-full object-cover group-hover:scale-105 transition duration-500">
-                        <span class="absolute top-3 right-3 px-2.5 py-1 rounded-full bg-white/90 backdrop-blur text-[11px] font-bold text-slate-800">Hill Country Ready</span>
+                    <div class="relative h-48 bg-white overflow-hidden flex items-center justify-center p-3 border-b border-slate-100">
+                        <img src="/uploads/fleet-kdh.png" alt="Toyota HiAce KDH Van" class="w-full h-full object-contain group-hover:scale-105 transition duration-500">
+                        <span class="absolute top-3 right-3 px-2.5 py-1 rounded-full bg-amberwarm text-white text-[10px] font-bold">6–8 Guests</span>
                     </div>
-                    <div class="p-6 flex-1 flex flex-col">
-                        <h3 class="font-bold text-xl text-slate-900">Premium 4x4 SUV</h3>
-                        <p class="text-xs font-medium text-ocean mb-3">Toyota Land Cruiser Prado / Montero</p>
-                        <div class="flex flex-wrap gap-2 text-xs font-semibold text-slate-700 mb-4">
-                            <span class="px-2.5 py-1 bg-white rounded-lg border border-slate-200">👤 Up to 4 Guests</span>
-                            <span class="px-2.5 py-1 bg-white rounded-lg border border-slate-200">🧳 4 Large Bags</span>
+                    <div class="p-5 flex-1 flex flex-col">
+                        <h3 class="font-bold text-lg text-slate-900">Toyota HiAce KDH</h3>
+                        <p class="text-xs font-medium text-ocean mb-2">Touring Van</p>
+                        <p class="text-xs text-slate-600 leading-relaxed mb-4">Spacious legroom, reclining seats, and generous luggage space for small groups and surfers.</p>
+                        <div class="flex flex-wrap gap-1.5 text-[11px] font-medium text-slate-700 mb-5">
+                            <span class="px-2 py-0.5 bg-white rounded-md border border-slate-200">❄️ Dual-Zone AC</span>
+                            <span class="px-2 py-0.5 bg-white rounded-md border border-slate-200">📶 Wi-Fi</span>
+                            <span class="px-2 py-0.5 bg-white rounded-md border border-slate-200">🧳 8 Bags</span>
                         </div>
-                        <p class="text-xs text-slate-600 leading-relaxed mb-5">Luxury 4x4 comfort engineered for winding hill-country roads in Ella, Nuwara Eliya tea estates, and scenic island-wide private tours.</p>
-                        <button type="button" onclick="selectPackage('Premium 4x4 SUV Transfer')" class="mt-auto w-full py-2.5 rounded-xl bg-white hover:bg-slate-900 hover:text-white border border-slate-300 text-slate-900 text-xs font-bold transition">
-                            Select SUV
+                        <button type="button" onclick="selectPackage('Toyota HiAce KDH Van Transfer')" class="mt-auto w-full py-2.5 rounded-xl bg-white hover:bg-slate-900 hover:text-white border border-slate-300 text-slate-900 text-xs font-bold transition">
+                            Select KDH Van
+                        </button>
+                    </div>
+                </div>
+
+                <!-- Vehicle 4: Toyota HiAce High-Roof -->
+                <div class="rounded-2xl bg-ivory border border-slate-200 overflow-hidden shadow-sm hover:shadow-lg hover:border-ocean/50 transition flex flex-col group">
+                    <div class="relative h-48 bg-white overflow-hidden flex items-center justify-center border-b border-slate-100">
+                        <img src="/uploads/fleet-highroof.jpg" alt="Toyota HiAce High-Roof" class="w-full h-full object-cover group-hover:scale-105 transition duration-500">
+                        <span class="absolute top-3 right-3 px-2.5 py-1 rounded-full bg-slate-900 text-white text-[10px] font-bold">9–14 Guests</span>
+                    </div>
+                    <div class="p-5 flex-1 flex flex-col">
+                        <h3 class="font-bold text-lg text-slate-900">HiAce High-Roof</h3>
+                        <p class="text-xs font-medium text-ocean mb-2">Grand Touring Coach</p>
+                        <p class="text-xs text-slate-600 leading-relaxed mb-4">Extra-tall cabin headroom and panoramic windows built for larger groups and multi-day island tours.</p>
+                        <div class="flex flex-wrap gap-1.5 text-[11px] font-medium text-slate-700 mb-5">
+                            <span class="px-2 py-0.5 bg-white rounded-md border border-slate-200">❄️ Overhead AC</span>
+                            <span class="px-2 py-0.5 bg-white rounded-md border border-slate-200">💺 Reclining</span>
+                            <span class="px-2 py-0.5 bg-white rounded-md border border-slate-200">🧳 12+ Bags</span>
+                        </div>
+                        <button type="button" onclick="selectPackage('Toyota HiAce High-Roof Transfer')" class="mt-auto w-full py-2.5 rounded-xl bg-white hover:bg-slate-900 hover:text-white border border-slate-300 text-slate-900 text-xs font-bold transition">
+                            Select High-Roof
                         </button>
                     </div>
                 </div>
@@ -770,23 +759,33 @@
             });
         });
 
-        // Auto-Play Video Slider
-        const vidTrack = document.getElementById('videoSliderTrack');
-        const vidNext = document.getElementById('vidNext');
-        const vidPrev = document.getElementById('vidPrev');
-        let vidIndex = 0;
+        // Seamless Preloaded Destination Video Switcher + Auto-Cycle
+        const destVideos = document.querySelectorAll('.dest-video');
+        const destPills = document.querySelectorAll('.dest-pill');
+        let destIdx = 0;
+        let destTimer = null;
 
-        function slideVideos(dir) {
-            const cards = vidTrack.children.length;
-            const visible = window.innerWidth >= 1024 ? 3 : (window.innerWidth >= 640 ? 2 : 1);
-            const maxIndex = Math.max(0, cards - visible);
-            vidIndex = (vidIndex + dir + (maxIndex + 1)) % (maxIndex + 1);
-            const cardWidth = vidTrack.children[0].offsetWidth + 20;
-            vidTrack.style.transform = `translateX(-${vidIndex * cardWidth}px)`;
+        function setDestVideo(idx) {
+            destIdx = (idx + destVideos.length) % destVideos.length;
+            destVideos.forEach((v, i) => {
+                if (i === destIdx) {
+                    v.classList.remove('opacity-0', 'pointer-events-none');
+                    v.classList.add('opacity-100');
+                    v.play().catch(() => {});
+                } else {
+                    v.classList.remove('opacity-100');
+                    v.classList.add('opacity-0', 'pointer-events-none');
+                }
+            });
+            destPills.forEach((p, i) => {
+                p.className = i === destIdx
+                    ? 'dest-pill px-4 py-2 rounded-full bg-white text-slate-900 text-xs font-bold shadow-md transition'
+                    : 'dest-pill px-4 py-2 rounded-full bg-white/25 hover:bg-white/40 backdrop-blur-md text-white text-xs font-semibold border border-white/40 transition';
+            });
+            clearInterval(destTimer);
+            destTimer = setInterval(() => setDestVideo(destIdx + 1), 8000);
         }
-        vidNext.addEventListener('click', () => slideVideos(1));
-        vidPrev.addEventListener('click', () => slideVideos(-1));
-        setInterval(() => slideVideos(1), 5000);
+        destTimer = setInterval(() => setDestVideo(destIdx + 1), 8000);
 
         // Postcard Feedback Slider
         const postcards = [
