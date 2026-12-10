@@ -1,3 +1,4 @@
+<?php require_once __DIR__ . '/config/db.php'; ?>
 <!DOCTYPE html>
 <html lang="en" class="scroll-smooth">
 <head>
@@ -36,6 +37,18 @@
             background: rgba(255, 255, 255, 0.82);
             backdrop-filter: blur(14px);
             -webkit-backdrop-filter: blur(14px);
+        }
+        @keyframes marqueeScroll {
+            0% { transform: translateX(0); }
+            100% { transform: translateX(-50%); }
+        }
+        .marquee-track {
+            display: flex;
+            width: max-content;
+            animation: marqueeScroll 28s linear infinite;
+        }
+        .marquee-wrap:hover .marquee-track {
+            animation-play-state: paused;
         }
     </style>
 </head>
@@ -369,6 +382,104 @@
         </div>
     </section>
 
+    <!-- Our Trusted Hotel Partners -->
+    <section id="hotel-partners" class="bg-white py-16 border-b border-slate-200/70 overflow-hidden">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 text-center mb-10">
+            <span class="text-xs font-bold uppercase tracking-widest text-ocean">Island-Wide Hospitality</span>
+            <h2 class="text-3xl sm:text-4xl font-bold text-slate-900 mt-1">Our Trusted Hotel Partners</h2>
+        </div>
+
+        <div class="marquee-wrap overflow-hidden">
+            <div class="marquee-track gap-12 px-6 items-center">
+                <?php
+                $partners = [
+                    ['name' => 'AMAGI HOTELS', 'sub' => 'Negombo • Trincomalee', 'color' => 'text-amber-600'],
+                    ['name' => 'AMAYA RESORTS', 'sub' => 'Kandy • Pasikudah • Dambulla', 'color' => 'text-amber-500'],
+                    ['name' => 'CINNAMON', 'sub' => 'HOTELS & RESORTS', 'color' => 'text-purple-700'],
+                    ['name' => 'EKHO', 'sub' => 'HOTELS & RESORTS', 'color' => 'text-indigo-700'],
+                    ['name' => 'JETWING', 'sub' => 'Yala • Galle • Negombo', 'color' => 'text-teal-700'],
+                    ['name' => 'HERITANCE', 'sub' => 'Kandalama • Ahungalla', 'color' => 'text-emerald-700'],
+                ];
+                for ($loop = 0; $loop < 2; $loop++):
+                    foreach ($partners as $pt): ?>
+                        <div class="w-48 shrink-0 flex flex-col items-center justify-center text-center py-2 opacity-85 hover:opacity-100 transition">
+                            <svg class="w-9 h-9 mb-2 <?= $pt['color'] ?>" fill="none" stroke="currentColor" stroke-width="1.6" viewBox="0 0 24 24">
+                                <path stroke-linecap="round" stroke-linejoin="round" d="M3 21h18M5 21V7l7-4 7 4v14M9 21v-4h6v4M9 10h.01M15 10h.01M9 14h.01M15 14h.01"/>
+                            </svg>
+                            <div class="font-bold text-sm tracking-widest text-slate-800 uppercase"><?= e($pt['name']) ?></div>
+                            <div class="text-[10px] tracking-wider text-slate-400 uppercase mt-0.5"><?= e($pt['sub']) ?></div>
+                        </div>
+                    <?php endforeach;
+                endfor; ?>
+            </div>
+        </div>
+    </section>
+
+    <!-- Latest Traveler Feedback + More Reviews -->
+    <section id="latest-feedback" class="bg-ivory py-16 border-b border-slate-200/70">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center max-w-2xl mx-auto mb-10">
+                <span class="text-xs font-bold uppercase tracking-widest text-ocean">Verified Guests</span>
+                <h2 class="text-3xl sm:text-4xl font-bold text-slate-900 mt-1">Latest Traveler Feedback</h2>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+                <div class="bg-white p-6 rounded-2xl border border-slate-200 shadow-sm">
+                    <div class="flex items-center justify-between text-xs text-slate-400 mb-3">
+                        <span class="text-amber-500 font-bold">★★★★★ 5.0</span>
+                        <span>Tangalle → Galle</span>
+                    </div>
+                    <p class="text-sm text-slate-700 leading-relaxed mb-4">"Our Toyota Noah was spotless and our chauffeur knew every quiet beach stop along the south coast. Instant WhatsApp confirmation!"</p>
+                    <div class="text-xs font-bold text-slate-900">Emma &amp; Oliver — United Kingdom</div>
+                </div>
+
+                <div class="bg-white p-6 rounded-2xl border border-slate-200 shadow-sm">
+                    <div class="flex items-center justify-between text-xs text-slate-400 mb-3">
+                        <span class="text-amber-500 font-bold">★★★★★ 5.0</span>
+                        <span>CMB Airport → Ella</span>
+                    </div>
+                    <p class="text-sm text-slate-700 leading-relaxed mb-4">"Smooth pickup at Colombo Airport after midnight. Comfortable Premio sedan, safe driving up to Ella, and zero hidden tolls."</p>
+                    <div class="text-xs font-bold text-slate-900">Lukas Weber — Germany</div>
+                </div>
+
+                <div class="bg-white p-6 rounded-2xl border border-slate-200 shadow-sm">
+                    <div class="flex items-center justify-between text-xs text-slate-400 mb-3">
+                        <span class="text-amber-500 font-bold">★★★★★ 5.0</span>
+                        <span>7-Day Island Tour</span>
+                    </div>
+                    <p class="text-sm text-slate-700 leading-relaxed mb-4">"Traveling as a family of 7 in the HiAce High-Roof was effortless. Plenty of luggage space and a wonderful local guide."</p>
+                    <div class="text-xs font-bold text-slate-900">Claire Martin — France</div>
+                </div>
+            </div>
+
+            <!-- Expandable More Reviews -->
+            <div id="moreReviewsGrid" class="hidden grid grid-cols-1 md:grid-cols-2 gap-6 mt-6">
+                <div class="bg-white p-6 rounded-2xl border border-slate-200 shadow-sm">
+                    <div class="flex items-center justify-between text-xs text-slate-400 mb-3">
+                        <span class="text-amber-500 font-bold">★★★★★ 5.0</span>
+                        <span>Mirissa → Yala</span>
+                    </div>
+                    <p class="text-sm text-slate-700 leading-relaxed mb-4">"Punctual 5:00 AM pickup for our Yala safari transfer. Highly recommend Tango Taxi for reliable early-morning rides."</p>
+                    <div class="text-xs font-bold text-slate-900">Noah &amp; Mia — Australia</div>
+                </div>
+                <div class="bg-white p-6 rounded-2xl border border-slate-200 shadow-sm">
+                    <div class="flex items-center justify-between text-xs text-slate-400 mb-3">
+                        <span class="text-amber-500 font-bold">★★★★★ 5.0</span>
+                        <span>Sigiriya → Kandy</span>
+                    </div>
+                    <p class="text-sm text-slate-700 leading-relaxed mb-4">"Great communication from booking to drop-off. Our driver spoke great English and showed us hidden viewpoints."</p>
+                    <div class="text-xs font-bold text-slate-900">Sofia Rossi — Italy</div>
+                </div>
+            </div>
+
+            <div class="text-center mt-8">
+                <button type="button" id="moreReviewsBtn" onclick="toggleMoreReviews()" class="px-7 py-2.5 rounded-full bg-stone-600 hover:bg-slate-900 text-white text-sm font-semibold transition shadow-sm">
+                    More Traveler Reviews
+                </button>
+            </div>
+        </div>
+    </section>
+
     <!-- 2. Private Vehicle Fleet & Interactive Booking / Confirmation Flow -->
     <section id="transfers" class="bg-white border-y border-slate-200/80 py-20">
         <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
@@ -568,27 +679,39 @@
 
     <!-- 4. Popular Routes & Destinations Preview -->
     <section class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 pb-20">
-        <h2 class="font-serif text-3xl font-bold text-slate-900 mb-8">Popular Southern &amp; Island Routes</h2>
+        <h2 class="text-3xl font-bold text-slate-900 mb-8">Popular Southern &amp; Island Routes</h2>
         <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-5">
-            <button onclick="prefillRoute('Tangalle', 'Galle')" class="text-left p-5 rounded-2xl bg-white border border-slate-200 hover:border-ocean hover:shadow-md transition group">
-                <span class="text-xs font-bold text-ocean uppercase">~1 hr 45 min • Coastal</span>
-                <h3 class="font-bold text-lg text-slate-900 mt-1 group-hover:text-ocean transition">Tangalle &rarr; Galle</h3>
-                <p class="text-xs text-slate-500 mt-2">Click to pre-fill this route in the booking form.</p>
+            <button onclick="prefillRoute('Tangalle', 'Galle')" class="text-left p-4 rounded-2xl bg-white border border-slate-200 hover:border-ocean hover:shadow-md transition group flex items-center gap-3.5">
+                <img src="/uploads/sigiriya-sunrise.jpg" alt="Tangalle to Galle" class="w-16 h-16 rounded-xl object-cover shrink-0">
+                <div>
+                    <span class="text-[11px] font-bold text-ocean uppercase">~1 hr 45 min • Coastal</span>
+                    <h3 class="font-bold text-base text-slate-900 mt-0.5 group-hover:text-ocean transition">Tangalle &rarr; Galle</h3>
+                    <p class="text-xs text-slate-500 mt-0.5">Click to pre-fill route</p>
+                </div>
             </button>
-            <button onclick="prefillRoute('Colombo Airport (CMB)', 'Tangalle')" class="text-left p-5 rounded-2xl bg-white border border-slate-200 hover:border-ocean hover:shadow-md transition group">
-                <span class="text-xs font-bold text-ocean uppercase">~3 hr • Expressway</span>
-                <h3 class="font-bold text-lg text-slate-900 mt-1 group-hover:text-ocean transition">CMB Airport &rarr; Tangalle</h3>
-                <p class="text-xs text-slate-500 mt-2">Direct airport arrival pickup with name board.</p>
+            <button onclick="prefillRoute('Colombo Airport (CMB)', 'Tangalle')" class="text-left p-4 rounded-2xl bg-white border border-slate-200 hover:border-ocean hover:shadow-md transition group flex items-center gap-3.5">
+                <img src="/uploads/waterfall.jpg" alt="CMB Airport to Tangalle" class="w-16 h-16 rounded-xl object-cover shrink-0">
+                <div>
+                    <span class="text-[11px] font-bold text-ocean uppercase">~3 hr • Expressway</span>
+                    <h3 class="font-bold text-base text-slate-900 mt-0.5 group-hover:text-ocean transition">CMB Airport &rarr; Tangalle</h3>
+                    <p class="text-xs text-slate-500 mt-0.5">Direct airport pickup</p>
+                </div>
             </button>
-            <button onclick="prefillRoute('Galle', 'Ella')" class="text-left p-5 rounded-2xl bg-white border border-slate-200 hover:border-ocean hover:shadow-md transition group">
-                <span class="text-xs font-bold text-ocean uppercase">~3 hr 30 min • Highlands</span>
-                <h3 class="font-bold text-lg text-slate-900 mt-1 group-hover:text-ocean transition">Galle &rarr; Ella</h3>
-                <p class="text-xs text-slate-500 mt-2">Scenic climb from the southern coast to tea country.</p>
+            <button onclick="prefillRoute('Galle', 'Ella')" class="text-left p-4 rounded-2xl bg-white border border-slate-200 hover:border-ocean hover:shadow-md transition group flex items-center gap-3.5">
+                <img src="/uploads/ella-train.jpg" alt="Galle to Ella" class="w-16 h-16 rounded-xl object-cover shrink-0">
+                <div>
+                    <span class="text-[11px] font-bold text-ocean uppercase">~3 hr 30 min • Highlands</span>
+                    <h3 class="font-bold text-base text-slate-900 mt-0.5 group-hover:text-ocean transition">Galle &rarr; Ella</h3>
+                    <p class="text-xs text-slate-500 mt-0.5">Coast to tea country</p>
+                </div>
             </button>
-            <button onclick="prefillRoute('Mirissa', 'Yala National Park')" class="text-left p-5 rounded-2xl bg-white border border-slate-200 hover:border-ocean hover:shadow-md transition group">
-                <span class="text-xs font-bold text-ocean uppercase">~2 hr 15 min • Wildlife</span>
-                <h3 class="font-bold text-lg text-slate-900 mt-1 group-hover:text-ocean transition">Mirissa &rarr; Yala</h3>
-                <p class="text-xs text-slate-500 mt-2">Seamless transfer to your Yala safari lodge.</p>
+            <button onclick="prefillRoute('Mirissa', 'Yala National Park')" class="text-left p-4 rounded-2xl bg-white border border-slate-200 hover:border-ocean hover:shadow-md transition group flex items-center gap-3.5">
+                <img src="/uploads/yala-leopard.jpg" alt="Mirissa to Yala" class="w-16 h-16 rounded-xl object-cover shrink-0">
+                <div>
+                    <span class="text-[11px] font-bold text-ocean uppercase">~2 hr 15 min • Wildlife</span>
+                    <h3 class="font-bold text-base text-slate-900 mt-0.5 group-hover:text-ocean transition">Mirissa &rarr; Yala</h3>
+                    <p class="text-xs text-slate-500 mt-0.5">Safari lodge transfer</p>
+                </div>
             </button>
         </div>
     </section>
@@ -784,8 +907,24 @@
             });
             clearInterval(destTimer);
             destTimer = setInterval(() => setDestVideo(destIdx + 1), 8000);
+
+        // Toggle More Traveler Reviews
+        function toggleMoreReviews() {
+            const grid = document.getElementById('moreReviewsGrid');
+            const btn = document.getElementById('moreReviewsBtn');
+            const isHidden = grid.classList.toggle('hidden');
+            btn.textContent = isHidden ? 'More Traveler Reviews' : 'Show Fewer Reviews';
+        }
         }
         destTimer = setInterval(() => setDestVideo(destIdx + 1), 8000);
+
+        // Toggle More Traveler Reviews
+        function toggleMoreReviews() {
+            const grid = document.getElementById('moreReviewsGrid');
+            const btn = document.getElementById('moreReviewsBtn');
+            const isHidden = grid.classList.toggle('hidden');
+            btn.textContent = isHidden ? 'More Traveler Reviews' : 'Show Fewer Reviews';
+        }
 
         // Postcard Feedback Slider
         const postcards = [
