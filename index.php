@@ -50,21 +50,51 @@
         .marquee-wrap:hover .marquee-track {
             animation-play-state: paused;
         }
+        /* CTA Pop-In + Gentle Floating Animation */
+        @keyframes ctaPopIn {
+            0% { opacity: 0; transform: scale(0.85) translateY(16px); }
+            70% { opacity: 1; transform: scale(1.04) translateY(-2px); }
+            100% { opacity: 1; transform: scale(1) translateY(0); }
+        }
+        @keyframes ctaFloat {
+            0%, 100% { transform: translateY(0); }
+            50% { transform: translateY(-5px); }
+        }
+        .cta-float {
+            animation: ctaPopIn 0.65s cubic-bezier(0.22, 1, 0.36, 1) forwards, ctaFloat 3.2s ease-in-out 0.65s infinite;
+        }
+        .cta-float:hover, .cta-float:focus-visible {
+            animation-play-state: paused;
+        }
+        /* Page-Load Logo Fill Animation */
+        @keyframes logoFillUp {
+            0% { clip-path: inset(100% 0 0 0); opacity: 0.35; }
+            100% { clip-path: inset(0 0 0 0); opacity: 1; }
+        }
+        .logo-fill-anim {
+            animation: logoFillUp 1.1s cubic-bezier(0.22, 1, 0.36, 1) forwards;
+        }
+        @media (prefers-reduced-motion: reduce) {
+            .cta-float, .logo-fill-anim { animation: none !important; }
+        }
     </style>
 </head>
 <body class="antialiased selection:bg-ocean/20 selection:text-ocean-dark">
 
+    <!-- Page Reload Fill Preloader -->
+    <div id="pageLoader" class="fixed inset-0 z-[100] bg-slate-950/95 backdrop-blur-md flex flex-col items-center justify-center transition-opacity duration-500">
+        <div class="relative w-64 sm:w-72">
+            <img src="/uploads/logo.png" alt="Loading Tango Taxi" class="w-full h-auto object-contain opacity-20 grayscale">
+            <img src="/uploads/logo.png" alt="Tango Taxi Sri Lanka" class="logo-fill-anim absolute inset-0 w-full h-auto object-contain">
+        </div>
+    </div>
+
     <!-- Transparent Navigation -->
     <header id="mainNav" class="fixed top-0 inset-x-0 z-50 transition-all duration-300">
         <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 h-20 flex items-center justify-between">
-            <!-- Placeholder Brand Logo -->
-            <a href="#" class="flex items-center gap-2.5 group">
-                <div class="w-9 h-9 rounded-xl bg-ocean text-white flex items-center justify-center shadow-sm">
-                    <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
-                        <path stroke-linecap="round" stroke-linejoin="round" d="M12 2L2 7l10 5 10-5-10-5zM2 17l10 5 10-5M2 12l10 5 10-5"/>
-                    </svg>
-                </div>
-                <span class="font-extrabold text-white tracking-widest text-xl sm:text-2xl uppercase drop-shadow-sm">Tango Taxi</span>
+            <!-- Brand Logo -->
+            <a href="#" class="flex items-center group">
+                <img src="/uploads/logo.png" alt="Tango Taxi Sri Lanka" class="h-14 sm:h-16 w-auto object-contain drop-shadow-sm">
             </a>
 
             <!-- Desktop Nav -->
@@ -79,7 +109,7 @@
 
             <!-- CTA + Mobile Toggle -->
             <div class="flex items-center gap-3">
-                <a href="#booking" class="hidden sm:inline-flex items-center px-7 py-2.5 rounded-full bg-white/20 hover:bg-white/30 backdrop-blur-md border border-white/35 text-white text-base font-semibold tracking-wide transition shadow-sm">
+                <a href="#booking" class="cta-float hidden sm:inline-flex items-center px-7 py-2.5 rounded-full bg-white/20 hover:bg-white/30 backdrop-blur-md border border-white/35 text-white text-base font-semibold tracking-wide transition shadow-sm">
                     Get A Free Quote
                 </a>
                 <button id="mobileMenuBtn" aria-label="Open menu" class="lg:hidden p-2 rounded-xl bg-white/15 backdrop-blur-md border border-white/25 text-white">
@@ -120,7 +150,7 @@
             <p class="text-base sm:text-lg text-white/90 max-w-2xl mx-auto mb-8">
                 Tailor-made holidays, private tours, and authentic experiences across Sri Lanka.
             </p>
-            <a href="#booking" class="inline-block px-8 py-3.5 rounded-full bg-yellow-400 hover:bg-yellow-300 text-slate-950 font-semibold text-sm sm:text-base transition shadow-lg">
+            <a href="#booking" class="cta-float inline-block px-8 py-3.5 rounded-full bg-yellow-400 hover:bg-yellow-300 text-slate-950 font-semibold text-sm sm:text-base transition shadow-lg">
                 Plan My Trip
             </a>
         </div>
@@ -681,33 +711,33 @@
     <section class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 pb-20">
         <h2 class="text-3xl font-bold text-slate-900 mb-8">Popular Southern &amp; Island Routes</h2>
         <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-5">
-            <button onclick="prefillRoute('Tangalle', 'Galle')" class="text-left p-4 rounded-2xl bg-white border border-slate-200 hover:border-ocean hover:shadow-md transition group flex items-center gap-3.5">
-                <img src="/uploads/sigiriya-sunrise.jpg" alt="Tangalle to Galle" class="w-16 h-16 rounded-xl object-cover shrink-0">
-                <div>
+            <button onclick="prefillRoute('Tangalle', 'Galle')" class="text-left overflow-hidden rounded-2xl bg-white border border-slate-200 hover:border-ocean hover:shadow-md transition group flex items-stretch">
+                <img src="/uploads/route-galle.jpg" alt="Tangalle to Galle" class="w-28 min-h-[108px] object-cover shrink-0">
+                <div class="p-4 flex flex-col justify-center">
                     <span class="text-[11px] font-bold text-ocean uppercase">~1 hr 45 min • Coastal</span>
                     <h3 class="font-bold text-base text-slate-900 mt-0.5 group-hover:text-ocean transition">Tangalle &rarr; Galle</h3>
                     <p class="text-xs text-slate-500 mt-0.5">Click to pre-fill route</p>
                 </div>
             </button>
-            <button onclick="prefillRoute('Colombo Airport (CMB)', 'Tangalle')" class="text-left p-4 rounded-2xl bg-white border border-slate-200 hover:border-ocean hover:shadow-md transition group flex items-center gap-3.5">
-                <img src="/uploads/waterfall.jpg" alt="CMB Airport to Tangalle" class="w-16 h-16 rounded-xl object-cover shrink-0">
-                <div>
+            <button onclick="prefillRoute('Colombo Airport (CMB)', 'Tangalle')" class="text-left overflow-hidden rounded-2xl bg-white border border-slate-200 hover:border-ocean hover:shadow-md transition group flex items-stretch">
+                <img src="/uploads/route-airport.jpg" alt="CMB Airport to Tangalle" class="w-28 min-h-[108px] object-cover shrink-0">
+                <div class="p-4 flex flex-col justify-center">
                     <span class="text-[11px] font-bold text-ocean uppercase">~3 hr • Expressway</span>
                     <h3 class="font-bold text-base text-slate-900 mt-0.5 group-hover:text-ocean transition">CMB Airport &rarr; Tangalle</h3>
                     <p class="text-xs text-slate-500 mt-0.5">Direct airport pickup</p>
                 </div>
             </button>
-            <button onclick="prefillRoute('Galle', 'Ella')" class="text-left p-4 rounded-2xl bg-white border border-slate-200 hover:border-ocean hover:shadow-md transition group flex items-center gap-3.5">
-                <img src="/uploads/ella-train.jpg" alt="Galle to Ella" class="w-16 h-16 rounded-xl object-cover shrink-0">
-                <div>
+            <button onclick="prefillRoute('Galle', 'Ella')" class="text-left overflow-hidden rounded-2xl bg-white border border-slate-200 hover:border-ocean hover:shadow-md transition group flex items-stretch">
+                <img src="/uploads/route-ella.jpg" alt="Galle to Ella" class="w-28 min-h-[108px] object-cover shrink-0">
+                <div class="p-4 flex flex-col justify-center">
                     <span class="text-[11px] font-bold text-ocean uppercase">~3 hr 30 min • Highlands</span>
                     <h3 class="font-bold text-base text-slate-900 mt-0.5 group-hover:text-ocean transition">Galle &rarr; Ella</h3>
                     <p class="text-xs text-slate-500 mt-0.5">Coast to tea country</p>
                 </div>
             </button>
-            <button onclick="prefillRoute('Mirissa', 'Yala National Park')" class="text-left p-4 rounded-2xl bg-white border border-slate-200 hover:border-ocean hover:shadow-md transition group flex items-center gap-3.5">
-                <img src="/uploads/yala-leopard.jpg" alt="Mirissa to Yala" class="w-16 h-16 rounded-xl object-cover shrink-0">
-                <div>
+            <button onclick="prefillRoute('Mirissa', 'Yala National Park')" class="text-left overflow-hidden rounded-2xl bg-white border border-slate-200 hover:border-ocean hover:shadow-md transition group flex items-stretch">
+                <img src="/uploads/route-mirissa.jpg" alt="Mirissa to Yala" class="w-28 min-h-[108px] object-cover shrink-0">
+                <div class="p-4 flex flex-col justify-center">
                     <span class="text-[11px] font-bold text-ocean uppercase">~2 hr 15 min • Wildlife</span>
                     <h3 class="font-bold text-base text-slate-900 mt-0.5 group-hover:text-ocean transition">Mirissa &rarr; Yala</h3>
                     <p class="text-xs text-slate-500 mt-0.5">Safari lodge transfer</p>
@@ -768,56 +798,95 @@
         </div>
     </section>
 
-    <!-- Footer -->
-    <footer id="contact" class="bg-slate-950 text-slate-400 py-14 border-t border-slate-800">
-        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 grid grid-cols-1 md:grid-cols-4 gap-10">
-            <div class="md:col-span-2">
-                <div class="flex items-center gap-2.5 text-white font-extrabold text-lg mb-3">
-                    <div class="w-8 h-8 rounded-lg bg-ocean flex items-center justify-center">
-                        <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M12 2L2 7l10 5 10-5-10-5zM2 17l10 5 10-5M2 12l10 5 10-5"/></svg>
-                    </div>
-                    <span>Tango Taxi Sri Lanka</span>
-                </div>
-                <p class="text-sm text-slate-400 max-w-sm">Modern private transfers, airport pickups, and curated island tours across Sri Lanka.</p>
-            </div>
+    <!-- Footer (Modern 4-Column Light Mode) -->
+    <footer id="contact" class="bg-white text-slate-600 pt-16 pb-8 border-t border-slate-200">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-10">
+            <!-- Column 1: Quick Links -->
             <div>
-                <h4 class="text-white font-semibold text-sm mb-3">Explore</h4>
-                <ul class="space-y-2 text-sm">
-                    <li><a href="#packages" class="hover:text-white transition">Tour Packages</a></li>
-                    <li><a href="#transfers" class="hover:text-white transition">Private Fleet</a></li>
-                    <li><a href="#booking" class="hover:text-white transition">Custom Trip</a></li>
+                <h4 class="text-slate-900 font-bold text-base mb-4">Quick Links</h4>
+                <ul class="space-y-2.5 text-sm">
+                    <li><a href="#" class="hover:text-ocean transition">Home</a></li>
+                    <li><a href="#our-story" class="hover:text-ocean transition">About Us</a></li>
+                    <li><a href="#packages" class="hover:text-ocean transition">Tour Packages</a></li>
+                    <li><a href="#transfers" class="hover:text-ocean transition">Private Fleet</a></li>
+                    <li><a href="/pages/blog/index.php" class="hover:text-ocean transition">Travel Blog</a></li>
+                    <li><a href="#booking" class="hover:text-ocean transition">Book a Ride</a></li>
                 </ul>
             </div>
+
+            <!-- Column 2: Tours & Transfers -->
             <div>
-                <h4 class="text-white font-semibold text-sm mb-3">Contact</h4>
-                <p class="text-sm">bookings@tangotaxisrilanka.com</p>
-                <p class="text-sm mt-1">WhatsApp: +94 77 000 0000</p>
-                <div class="flex gap-4 mt-4 text-xs font-semibold text-slate-300">
-                    <a href="#" class="hover:text-ocean">Instagram</a>
-                    <a href="#" class="hover:text-ocean">TripAdvisor</a>
-                    <a href="#" class="hover:text-ocean">WhatsApp</a>
+                <h4 class="text-slate-900 font-bold text-base mb-4">Tours &amp; Transfers</h4>
+                <ul class="space-y-2.5 text-sm">
+                    <li><a href="#packages" class="hover:text-ocean transition">Classic Mini Tour</a></li>
+                    <li><a href="#packages" class="hover:text-ocean transition">Best of Sri Lanka</a></li>
+                    <li><a href="#packages" class="hover:text-ocean transition">Scenic Sri Lanka</a></li>
+                    <li><a href="#booking" class="hover:text-ocean transition">Tangalle &rarr; Galle Transfer</a></li>
+                    <li><a href="#booking" class="hover:text-ocean transition">CMB Airport Pickups</a></li>
+                </ul>
+            </div>
+
+            <!-- Column 3: Get In Touch -->
+            <div>
+                <h4 class="text-slate-900 font-bold text-base mb-4">Get In Touch</h4>
+                <div class="space-y-2.5 text-sm">
+                    <p><span class="font-semibold text-slate-800">Call Us:</span> +94 77 000 0000</p>
+                    <p><span class="font-semibold text-slate-800">WhatsApp:</span> +94 77 000 0000</p>
+                    <p><a href="mailto:bookings@tangotaxisrilanka.com" class="text-ocean hover:underline">bookings@tangotaxisrilanka.com</a></p>
+                    <p class="text-xs text-slate-500 pt-1 leading-relaxed">
+                        Tangalle &amp; Galle Southern Coast,<br>
+                        Sri Lanka — 24/7 Islandwide Service
+                    </p>
+                </div>
+            </div>
+
+            <!-- Column 4: Brand Logo & Social Icons -->
+            <div class="flex flex-col items-start lg:items-end justify-between">
+                <div class="mb-5">
+                    <img src="/uploads/logo.png" alt="Tango Taxi Sri Lanka" class="h-16 w-auto object-contain">
+                </div>
+                <div class="flex items-center gap-2.5">
+                    <a href="#" aria-label="WhatsApp" class="w-9 h-9 rounded-full bg-slate-100 hover:bg-ocean hover:text-white text-slate-700 flex items-center justify-center transition">
+                        <svg class="w-4 h-4" fill="currentColor" viewBox="0 0 24 24"><path d="M12.04 2C6.58 2 2.13 6.45 2.13 11.91c0 1.75.46 3.45 1.32 4.95L2.05 22l5.25-1.38c1.45.79 3.08 1.21 4.74 1.21 5.46 0 9.91-4.45 9.91-9.91C21.95 6.45 17.5 2 12.04 2zm5.79 14.12c-.24.68-1.41 1.3-1.95 1.38-.5.08-1.13.11-1.82-.11-.42-.13-.96-.31-1.65-.61-2.9-1.25-4.79-4.17-4.93-4.36-.14-.19-1.18-1.57-1.18-3s.75-2.13 1.01-2.42c.27-.29.58-.36.77-.36h.56c.18 0 .42-.07.66.5.24.58.82 2 .89 2.15.07.15.12.32.02.51-.1.19-.15.31-.29.48-.15.17-.31.38-.44.51-.14.14-.29.3-.13.58.17.29.74 1.22 1.59 1.98 1.09.97 2.01 1.27 2.3 1.42.29.14.46.12.63-.07.17-.19.72-.84.91-1.13.19-.29.38-.24.65-.14.27.1 1.71.81 2 .95.29.15.48.22.55.34.07.12.07.7-.17 1.38z"/></svg>
+                    </a>
+                    <a href="#" aria-label="Facebook" class="w-9 h-9 rounded-full bg-slate-100 hover:bg-ocean hover:text-white text-slate-700 flex items-center justify-center transition">
+                        <svg class="w-4 h-4" fill="currentColor" viewBox="0 0 24 24"><path d="M14 13.5h2.5l1-4H14v-2c0-1.03 0-2 2-2h1.5V2.14c-.326-.043-1.557-.14-2.857-.14C11.928 2 10 3.657 10 6.7v2.8H7v4h3V22h4v-8.5z"/></svg>
+                    </a>
+                    <a href="#" aria-label="Instagram" class="w-9 h-9 rounded-full bg-slate-100 hover:bg-ocean hover:text-white text-slate-700 flex items-center justify-center transition">
+                        <svg class="w-4 h-4" fill="currentColor" viewBox="0 0 24 24"><path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zm0-2.163c-3.259 0-3.667.014-4.947.072-4.358.2-6.78 2.618-6.98 6.98-.059 1.281-.073 1.689-.073 4.948 0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98 1.281.058 1.689.072 4.948.072 3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98-1.281-.059-1.69-.073-4.949-.073zm0 5.838c-3.403 0-6.162 2.759-6.162 6.162s2.759 6.163 6.162 6.163 6.162-2.759 6.162-6.163c0-3.403-2.759-6.162-6.162-6.162zm0 10.162c-2.209 0-4-1.79-4-4 0-2.209 1.791-4 4-4s4 1.791 4 4c0 2.21-1.791 4-4 4zm6.406-11.845c-.796 0-1.441.645-1.441 1.44s.645 1.44 1.441 1.44c.795 0 1.439-.645 1.439-1.44s-.644-1.44-1.439-1.44z"/></svg>
+                    </a>
                 </div>
             </div>
         </div>
-        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 mt-10 pt-6 border-t border-slate-800/80 text-xs text-slate-500 flex flex-col sm:flex-row justify-between gap-2">
-            <span>&copy; <?= date('Y') ?> Tango Taxi Sri Lanka. All rights reserved.</span>
-            <span>Crafted for effortless island travel.</span>
+
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 mt-12 pt-6 border-t border-slate-200 text-center text-xs text-slate-500">
+            &copy; <?= date('Y') ?> Tango Taxi Sri Lanka. All rights reserved. | Developed by <span class="font-semibold text-slate-800">KodeFlow</span>
         </div>
     </footer>
 
     <script>
+        // Page Reload Fill Preloader Fade-Out
+        function hidePageLoader() {
+            const loader = document.getElementById('pageLoader');
+            if (!loader) return;
+            loader.classList.add('opacity-0', 'pointer-events-none');
+            setTimeout(() => loader.remove(), 500);
+        }
+        window.addEventListener('load', () => setTimeout(hidePageLoader, 1200));
+        setTimeout(hidePageLoader, 2000); // Safety fallback
+
         // Mobile Menu Toggle
         const mobileMenuBtn = document.getElementById('mobileMenuBtn');
         const mobileDrawer = document.getElementById('mobileDrawer');
         mobileMenuBtn.addEventListener('click', () => mobileDrawer.classList.toggle('hidden'));
 
-        // Transparent to dark glass navbar on scroll
+        // Hide navbar when user scrolls down, show at top
         const mainNav = document.getElementById('mainNav');
         window.addEventListener('scroll', () => {
-            if (window.scrollY > 40) {
-                mainNav.classList.add('bg-slate-950/80', 'backdrop-blur-md', 'shadow-sm');
+            if (window.scrollY > 80) {
+                mainNav.classList.add('-translate-y-full', 'opacity-0', 'pointer-events-none');
             } else {
-                mainNav.classList.remove('bg-slate-950/80', 'backdrop-blur-md', 'shadow-sm');
+                mainNav.classList.remove('-translate-y-full', 'opacity-0', 'pointer-events-none');
             }
         });
 
