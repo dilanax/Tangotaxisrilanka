@@ -1,0 +1,96 @@
+{
+  "defaultShade": "Espresso Brown",
+  "shades": [
+    {
+      "name": "Natural Black",
+      "hex": "#171717",
+      "brand": "Wella Professionals Koleston Perfect",
+      "shadeCode": "2/0 · Jet Gloss",
+      "halfSqueeze": "30g Colour Cream + 45ml Emulsion",
+      "developerRatio": "1 : 1.5 (10 Vol / 3%)",
+      "processingMinutes": 25,
+      "applicationNote": "Apply evenly from roots to mid-lengths, emulsify ends for last 5 minutes.",
+      "sampleImage": "/assets/images/style-butterfly.jpg",
+      "videoUrl": "/assets/videos/hero-salon.mp4",
+      "priceLkr": 4500
+    },
+    {
+      "name": "Espresso Brown",
+      "hex": "#3B251A",
+      "brand": "L'Oréal Professionnel iNOA",
+      "shadeCode": "4.01 · Deep Espresso",
+      "halfSqueeze": "30g Oil-Delivered Cream + 45ml Oxidant",
+      "developerRatio": "1 : 1.5 (20 Vol / 6%)",
+      "processingMinutes": 30,
+      "applicationNote": "Section hair into 4 quadrants; saturate roots first, then comb through lengths.",
+      "sampleImage": "/assets/images/about-salon.png",
+      "videoUrl": "/assets/videos/hero-salon.mp4",
+      "priceLkr": 5200
+    },
+    {
+      "name": "Caramel Brown",
+      "hex": "#7A5236",
+      "brand": "Schwarzkopf Igora Royal",
+      "shadeCode": "6-65 · Warm Caramel",
+      "halfSqueeze": "30g Colour Cream + 30ml Lotion",
+      "developerRatio": "1 : 1 (20 Vol / 6%)",
+      "processingMinutes": 35,
+      "applicationNote": "Feather brush strokes along face-framing layers for sunlit dimension.",
+      "sampleImage": "/assets/images/tryon-female-wolf.jpg",
+      "videoUrl": "/assets/videos/hero-salon.mp4",
+      "priceLkr": 5800
+    },
+    {
+      "name": "Ash Blonde",
+      "hex": "#D7B36A",
+      "brand": "Wella Illumina Color",
+      "shadeCode": "9/60 · Champagne Ash",
+      "halfSqueeze": "30g Luminous Cream + 60ml Developer",
+      "developerRatio": "1 : 2 (20 Vol / 6%)",
+      "processingMinutes": 35,
+      "applicationNote": "Apply on pre-lightened sections; monitor brass neutralisation every 10 mins.",
+      "sampleImage": "/assets/images/stylist-nethmi.jpg",
+      "videoUrl": "/assets/videos/hero-salon.mp4",
+      "priceLkr": 7500
+    },
+    {
+      "name": "Ash Grey",
+      "hex": "#8F9399",
+      "brand": "Schwarzkopf Igora Vibrance",
+      "shadeCode": "9.5-1 · Slate Silver",
+      "halfSqueeze": "30g Demi Gel + 30ml Activator",
+      "developerRatio": "1 : 1 (6 Vol / 1.9%)",
+      "processingMinutes": 20,
+      "applicationNote": "Glaze rapidly on damp towel-dried hair for an even metallic slate tone.",
+      "sampleImage": "/assets/images/tryon-male-taper.jpg",
+      "videoUrl": "/assets/videos/hero-salon.mp4",
+      "priceLkr": 7800
+    },
+    {
+      "name": "Copper Auburn",
+      "hex": "#B4532A",
+      "brand": "L'Oréal Professionnel Majirel",
+      "shadeCode": "7.44 · Intense Copper",
+      "halfSqueeze": "25g Cream + 37.5ml Oxydant",
+      "developerRatio": "1 : 1.5 (20 Vol / 6%)",
+      "processingMinutes": 35,
+      "applicationNote": "Keep 1cm off scalp on initial pass; saturate roots last for uniform warmth.",
+      "sampleImage": "/assets/images/tryon-female-bob.jpg",
+      "videoUrl": "/assets/videos/hero-salon.mp4",
+      "priceLkr": 6200
+    },
+    {
+      "name": "Burgundy",
+      "hex": "#5D192B",
+      "brand": "Wella Professionals Koleston Perfect",
+      "shadeCode": "55/66 · Deep Plum",
+      "halfSqueeze": "30g Colour Cream + 45ml Developer",
+      "developerRatio": "1 : 1.5 (20 Vol / 6%)",
+      "processingMinutes": 35,
+      "applicationNote": "Apply generously in fine subsections to lock in rich, high-gloss pigment.",
+      "sampleImage": "/assets/images/tryon-male-curly.jpg",
+      "videoUrl": "/assets/videos/hero-salon.mp4",
+      "priceLkr": 6000
+    }
+  ]
+}
